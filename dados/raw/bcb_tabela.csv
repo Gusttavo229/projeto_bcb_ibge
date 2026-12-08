@@ -1,0 +1,1001 @@
+﻿,AnoMes,tipopessoa,formainic,finalidade,porte,mei,cnssecao,mesmatit,naturezarel,qtpagador,qtrecebedor,qtlanliq,vllanliq,vlcompra,vldinespec
+0,202601,PJ,N/D,NA,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,10216,9161,12306,34603287.12,0.0,0.0
+1,202605,PJ,DICT,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,58523,26223,148885,1299456292.8,0.0,0.0
+2,202509,PJ,QRDN,Pix,Demais,N,N - Atividades administrativas e servicos complementares,S,B2B,123,123,1701,24023874.31,0.0,0.0
+3,202501,PJ,DICT,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,552252,65884,669899,778818102.84,0.0,0.0
+4,202505,PJ,QRES,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,20930929,461444,40292631,3633292946.92,0.0,0.0
+5,202507,PJ,QRDN,Pix,Microempresa,S,C - Industrias de transformacao,N,B2B,47507,12195,72025,4471715.89,0.0,0.0
+6,202602,PJ,MANU,Pix,Pequeno Porte,N,P - Educacao,N,P2B,33886,7069,49943,32079385.52,0.0,0.0
+7,202504,PJ,DICT,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,P2B,262058,22562,409071,586690057.68,0.0,0.0
+8,202605,PJ,DICT,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,G2B,3542,4278,8767,63681097.97,0.0,0.0
+9,202506,PJ,N/D,NA,Pequeno Porte,N,J - Informação e comunicação,N,P2B,754,546,946,2864370.13,0.0,0.0
+10,202512,PJ,DICT,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,8272,6373,14899,27716425.93,0.0,0.0
+11,202503,PJ,MANU,Pix,Microempresa,N,S - Outras atividades de servicos,S,B2B,13563,13563,146749,136821907.27,0.0,0.0
+12,202504,PJ,QRDN,Pix,Microempresa,S,I - Alojamento e alimentacao,N,P2B,6462244,128471,10909137,288456265.98,0.0,0.0
+13,202605,PJ,QRDN,Pix,Demais,N,J - Informação e comunicação,N,P2B,40153177,2987,80425439,6104652514.61,0.0,0.0
+14,202603,PJ,AUTO,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,23,15,24,3481.16,0.0,0.0
+15,202606,PJ,MANU,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,43062,43062,8005893,112894682145.4,0.0,0.0
+16,202502,PJ,MANU,Pix,Pequeno Porte,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,2637,1022,6295,29012546.27,0.0,0.0
+17,202608,PJ,QRDN,Pix,Demais,N,C - Industrias de transformacao,N,B2B,374408,5730,832762,4396228744.83,0.0,0.0
+18,202508,PJ,MANU,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,G2G,1038,1617,8975,1802683661.82,0.0,0.0
+19,202605,PJ,MANU,Pix,Microempresa,N,S - Outras atividades de servicos,N,P2B,304811,81894,540733,142497349.13,0.0,0.0
+20,202601,PJ,DICT,Pix,Microempresa,N,F - Construcao,N,G2B,1088,1654,3027,40471303.64,0.0,0.0
+21,202603,PJ,N/D,NA,Demais,N,C - Industrias de transformacao,N,B2B,2270,4225,6740,44290931.73,0.0,0.0
+22,202609,PJ,QRDN,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,B2G,3408897,4853,9527090,18022569255.84,0.0,0.0
+23,202502,PJ,N/D,NA,Microempresa,S,I - Alojamento e alimentacao,N,B2B,2879,20466,33524,3463752.49,0.0,0.0
+24,202506,PJ,DICT,Pix,Microempresa,N,J - Informação e comunicação,N,G2B,2234,2061,4367,13632701.69,0.0,0.0
+25,202506,PJ,DICT,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,13440,1977,21696,127272884.68,0.0,0.0
+26,202610,PJ,QRDN,Pix,Demais,N,D - Eletricidade e gas,N,G2B,237,39,689,2278224.79,0.0,0.0
+27,202608,PJ,QRES,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,444,104,586,164690.92,0.0,0.0
+28,202601,PF,MANU,Pix,NA,N,Pessoa fisica,N,B2P,2549028,17262707,59200029,71806201091.77,0.0,0.0
+29,202510,PJ,N/D,NA,Pequeno Porte,S,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,28,32,143,12874.73,0.0,0.0
+30,202606,PJ,QRES,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,1595324,42642,2308730,364199701.42,0.0,0.0
+31,202604,PJ,QRES,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,126,126,386,6796728.45,0.0,0.0
+32,202604,PJ,DICT,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,126669,126669,1068465,9059028427.38,0.0,0.0
+33,202609,PJ,MANU,Pix,Demais,N,U - Organismos internacionais e outras instituicoes extraterritoriais,N,P2B,891,112,1413,787429.43,0.0,0.0
+34,202503,PJ,MANU,Pix,Pequeno Porte,S,J - Informação e comunicação,N,B2B,27,32,99,186440.56,0.0,0.0
+35,202505,PJ,MANU,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,S,B2B,4985,4985,56416,165964384.76,0.0,0.0
+36,202509,PJ,MANU,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,3599,3141,10795,108417059.54,0.0,0.0
+37,202606,PJ,QRES,Pix,Demais,N,I - Alojamento e alimentacao,N,B2B,19186,1122,27845,9063143.64,0.0,0.0
+38,202510,PJ,QRDN,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,2354,329,3634,264190.23,0.0,0.0
+39,202512,PJ,N/D,NA,Demais,N,"O - Administracao publica, defesa e seguridade social",N,P2G,395,305,470,716686.3,0.0,0.0
+40,202510,PJ,QRES,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,22291082,479981,43761769,3969546264.62,0.0,0.0
+41,202603,PJ,N/D,NA,Microempresa,N,T - Servicos domesticos,N,P2B,34,33,44,10303.24,0.0,0.0
+42,202507,PJ,QRDN,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,B2B,10418,1202,13173,21771264.11,0.0,0.0
+43,202610,PJ,INIC,Pix,Microempresa,S,C - Industrias de transformacao,S,B2B,378,378,1468,437313.35,0.0,0.0
+44,202610,PJ,AUTO,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,15079,13,15549,413858.36,0.0,0.0
+45,202605,PJ,MANU,Pix,NA,N,Pessoa fisica,N,B2B,37,346,523,742622.1,0.0,0.0
+46,202606,PJ,DICT,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,7027,17524,42025,200093041.9,0.0,0.0
+47,202507,PJ,QRDN,Pix,Demais,N,L - Atividades imobiliarias,N,B2B,44229,1640,61822,39253771.8,0.0,0.0
+48,202510,PJ,APDN,Pix,Demais,N,F - Construcao,N,P2B,54,16,56,1902.6,0.0,0.0
+49,202606,PJ,APDN,Pix,Demais,N,S - Outras atividades de servicos,N,B2B,15,16,19,809.4,0.0,0.0
+50,202606,PJ,AUTO,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,P2B,307,41,344,41467.41,0.0,0.0
+51,202607,PJ,DICT,Pix,Demais,N,P - Educacao,N,G2B,264,193,667,5405485.74,0.0,0.0
+52,202601,PJ,QRDN,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,24,24,51,115852.14,0.0,0.0
+53,202602,PJ,N/D,NA,Microempresa,N,J - Informação e comunicação,N,B2B,1976,12014,21603,9634034.24,0.0,0.0
+54,202604,PJ,MANU,Pix,Microempresa,S,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,99156,49294,302825,61423795.37,0.0,0.0
+55,202507,PJ,DICT,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,63082,63082,278363,1548554662.06,0.0,0.0
+56,202607,PJ,MANU,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,26040,115416,612411,573307085.9,0.0,0.0
+57,202606,PJ,QRES,Pix,Microempresa,N,J - Informação e comunicação,N,B2B,61577,7573,84984,35174482.71,0.0,0.0
+58,202609,PJ,AUTO,Pix,Microempresa,N,P - Educacao,N,P2B,4780,663,5071,1121699.07,0.0,0.0
+59,202605,PF,DICT,Pix,NA,S,Pessoa fisica,N,P2P,74581309,14416924,236845068,53890882026.7,0.0,0.0
+60,202610,PJ,N/D,NA,Demais,N,C - Industrias de transformacao,N,B2B,2506,4769,7765,90056267.32,0.0,0.0
+61,202503,PJ,QRES,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,471205,18999,855099,1066855431.42,0.0,0.0
+62,202610,PJ,DICT,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,G2B,397,388,1003,65393895.95,0.0,0.0
+63,202608,PJ,AUTO,Pix,Pequeno Porte,N,S - Outras atividades de servicos,N,P2B,1014,47,1083,105636.65,0.0,0.0
+64,202607,PJ,APDN,Pix,Microempresa,N,I - Alojamento e alimentacao,N,P2B,70824,45868,94100,3278945.5,0.0,0.0
+65,202607,PJ,N/D,NA,Microempresa,N,J - Informação e comunicação,N,P2B,6686,3668,7956,15575912.48,0.0,0.0
+66,202511,PJ,MANU,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",S,B2B,131,131,1219,478920.4,0.0,0.0
+67,202603,PJ,INIC,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,P2B,11,11,18,7829.0,0.0,0.0
+68,202601,PJ,MANU,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,679,2286,6990,77205306.16,0.0,0.0
+69,202511,PJ,APDN,Pix,Microempresa,S,F - Construcao,N,P2B,243,187,286,6955.33,0.0,0.0
+70,202610,PJ,N/D,NA,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,5113,2421,7462,13072556.91,0.0,0.0
+71,202602,PJ,DICT,Pix,Microempresa,S,P - Educacao,N,B2B,128364,96756,216760,337739917.69,0.0,0.0
+72,202504,PJ,QRDN,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,49401,846,68725,5778589.76,0.0,0.0
+73,202604,PJ,INIC,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,18,18,43,205774.31,0.0,0.0
+74,202502,PJ,DICT,Pix,Demais,N,Q - Saude humana e servicos sociais,N,B2B,99255,31135,155132,1048067454.42,0.0,0.0
+75,202505,PJ,QRDN,Pix,Pequeno Porte,S,J - Informação e comunicação,N,P2B,2974,14,3056,132738.43,0.0,0.0
+76,202502,PJ,DICT,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,G2B,51,38,91,483546.21,0.0,0.0
+77,202508,PJ,DICT,Pix,Microempresa,S,J - Informação e comunicação,N,G2B,576,588,795,1867833.33,0.0,0.0
+78,202606,PJ,DICT,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,61238,9658,99350,488544978.35,0.0,0.0
+79,202608,PJ,QRDN,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,132,57,486,193635.94,0.0,0.0
+80,202609,PJ,MANU,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,2302,2302,27940,85169424.25,0.0,0.0
+81,202511,PJ,N/D,NA,Pequeno Porte,N,I - Alojamento e alimentacao,N,B2B,1229,5195,9602,3986543.33,0.0,0.0
+82,202604,PJ,QRDN,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,134190,1397,306720,69949098.78,0.0,0.0
+83,202601,PJ,MANU,Pix,Demais,N,D - Eletricidade e gas,S,B2B,1029,1029,11742,14261856594.46,0.0,0.0
+84,202504,PJ,MANU,Pix,Microempresa,N,S - Outras atividades de servicos,S,B2B,13618,13618,148739,139924414.33,0.0,0.0
+85,202508,PJ,APDN,Pix,Microempresa,N,J - Informação e comunicação,N,P2B,254,129,292,11958.92,0.0,0.0
+86,202605,PJ,QRES,Pix,Microempresa,S,T - Servicos domesticos,S,B2B,62,62,100,48425.95,0.0,0.0
+87,202512,PJ,DICT,Pix,Pequeno Porte,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,26015,5063,39414,251921424.6,0.0,0.0
+88,202511,PJ,DICT,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,30849,18101,62397,503107688.55,0.0,0.0
+89,202606,PJ,N/D,NA,Pequeno Porte,N,P - Educacao,N,P2B,639,580,719,1647643.46,0.0,0.0
+90,202508,PJ,QRES,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,338934,131615,508811,63697850.61,0.0,0.0
+91,202512,PJ,MANU,Pix,Demais,N,I - Alojamento e alimentacao,N,P2B,14032,3413,27434,27491080.02,0.0,0.0
+92,202606,PJ,DICT,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",N,B2B,52601,13749,73859,742078466.07,0.0,0.0
+93,202609,PJ,AUTO,Pix,Microempresa,N,C - Industrias de transformacao,N,P2B,19,14,19,6219.05,0.0,0.0
+94,202608,PJ,DICT,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",S,B2B,46837,46837,245806,2179452785.23,0.0,0.0
+95,202503,PJ,DICT,Pix,Microempresa,N,I - Alojamento e alimentacao,N,B2B,608882,185040,1499159,1749566836.84,0.0,0.0
+96,202501,PJ,N/D,NA,Pequeno Porte,N,Q - Saude humana e servicos sociais,S,B2B,40,40,47,136403.1,0.0,0.0
+97,202510,PJ,QRES,Pix,Microempresa,N,P - Educacao,N,P2B,563763,27414,760174,132845417.51,0.0,0.0
+98,202507,PJ,MANU,Pix,Microempresa,N,F - Construcao,N,G2B,302,892,2797,44631713.79,0.0,0.0
+99,202609,PJ,QRES,Pix,Microempresa,N,Q - Saude humana e servicos sociais,N,P2B,1879383,110715,2176766,681597066.2,0.0,0.0
+100,202607,PJ,MANU,Pix,Microempresa,S,P - Educacao,N,G2B,152,259,303,1442178.08,0.0,0.0
+101,202511,PJ,MANU,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,G2B,23,116,249,54895186.54,0.0,0.0
+102,202512,PJ,MANU,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,G2B,19,32,45,117560.05,0.0,0.0
+103,202507,PJ,QRDN,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,B2B,111275,9375,170926,33565656.9,0.0,0.0
+104,202502,PJ,DICT,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,8184,1554,14240,296704565.52,0.0,0.0
+105,202607,PJ,MANU,Pix,Microempresa,N,I - Alojamento e alimentacao,N,P2B,602774,141153,1453776,331941460.64,0.0,0.0
+106,202604,PJ,QRES,Pix,Microempresa,N,P - Educacao,N,B2B,31195,11846,41984,19764390.27,0.0,0.0
+107,202506,PJ,MANU,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,4449,4449,77969,91592381676.36,0.0,0.0
+108,202503,PJ,QRDN,Pix,Pequeno Porte,S,F - Construcao,N,P2B,442,14,596,31035.15,0.0,0.0
+109,202610,PJ,MANU,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,46852,46189,325051,23204069314.34,0.0,0.0
+110,202606,PJ,N/D,NA,Demais,N,"O - Administracao publica, defesa e seguridade social",N,P2G,650,309,723,1040036.32,0.0,0.0
+111,202601,PJ,APDN,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,34,25,40,1060.78,0.0,0.0
+112,202604,PJ,QRDN,Pix,Pequeno Porte,N,F - Construcao,S,B2B,82,82,167,1707658.17,0.0,0.0
+113,202606,PJ,QRES,Pix,Microempresa,N,S - Outras atividades de servicos,N,B2B,141745,40627,183617,40113820.68,0.0,0.0
+114,202512,PJ,MANU,Pix,Microempresa,S,S - Outras atividades de servicos,N,P2B,690943,263739,1268756,203144688.42,0.0,0.0
+115,202610,PJ,QRDN,Pix Saque,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,582,65,982,665329.59,0.0,665329.59
+116,202506,PJ,N/D,NA,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,1800,5618,8513,17980987.62,0.0,0.0
+117,202609,PJ,QRES,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,710,710,1752,10046378.63,0.0,0.0
+118,202501,PJ,QRDN,Pix,Microempresa,S,T - Servicos domesticos,N,B2B,756,268,1227,134459.89,0.0,0.0
+119,202605,PJ,QRES,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,P2B,62990,3904,87258,5505232.9,0.0,0.0
+120,202504,PJ,MANU,Pix,Pequeno Porte,N,B - Industrias extrativas,S,B2B,111,111,664,9044566.56,0.0,0.0
+121,202601,PJ,DICT,Pix,NA,N,Pessoa fisica,N,B2B,25,23,29,508770.57,0.0,0.0
+122,202507,PJ,MANU,Pix,Demais,N,"H - Transporte, armazenagem e correio",N,B2B,19651,11299,392997,10131897347.06,0.0,0.0
+123,202507,PJ,DICT,Pix,Microempresa,N,Q - Saude humana e servicos sociais,N,G2B,1286,4241,6317,40608206.85,0.0,0.0
+124,202512,PJ,MANU,Pix,Microempresa,N,T - Servicos domesticos,N,B2B,309,484,1662,2095521.38,0.0,0.0
+125,202602,PJ,MANU,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,P2B,217412,105140,706476,144179992.18,0.0,0.0
+126,202509,PF,MANU,Pix,NA,N,Pessoa fisica,N,P2P,50755274,54784915,281278862,58164768478.07,0.0,0.0
+127,202507,PJ,MANU,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,102670,10204,222184,1244787101.72,0.0,0.0
+128,202602,PJ,MANU,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,G2B,41,210,519,937067.44,0.0,0.0
+129,202508,PJ,N/D,NA,Pequeno Porte,N,I - Alojamento e alimentacao,N,B2B,1194,4298,7640,3387566.95,0.0,0.0
+130,202505,PJ,MANU,Pix,Microempresa,S,Q - Saude humana e servicos sociais,N,B2B,637,2034,6192,5165060.53,0.0,0.0
+131,202503,PJ,DICT,Pix,Pequeno Porte,S,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,306,14,1376,199932.93,0.0,0.0
+132,202511,PJ,QRES,Pix,Demais,N,"H - Transporte, armazenagem e correio",N,B2B,12167,1705,17721,30738703.87,0.0,0.0
+133,202608,PJ,DICT,Pix,Microempresa,N,B - Industrias extrativas,S,B2B,598,598,2609,47011794.21,0.0,0.0
+134,202505,PJ,QRDN,Pix,Microempresa,S,C - Industrias de transformacao,N,B2B,41875,11270,63884,4214980.65,0.0,0.0
+135,202512,PJ,QRES,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,1469944,63945,1966198,366807582.16,0.0,0.0
+136,202507,PF,QRES,Pix,NA,S,Pessoa fisica,N,P2P,27183248,1375348,52801314,2224457289.8,0.0,0.0
+137,202501,PJ,QRES,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,243474,104227,387353,49399629.95,0.0,0.0
+138,202605,PJ,DICT,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,P2B,114334,15519,143388,486140279.07,0.0,0.0
+139,202603,PJ,QRES,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,1688,1688,4467,71697014.58,0.0,0.0
+140,202609,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,G2B,937,1144,1924,23358389.82,0.0,0.0
+141,202503,PJ,QRDN,Pix Saque,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,41,41,189,60093.34,0.0,60093.34
+142,202512,PJ,QRDN,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,N,G2B,27,31,37,15324.12,0.0,0.0
+143,202607,PJ,QRDN,Pix,Microempresa,N,C - Industrias de transformacao,S,B2B,2116,2116,19903,12395572.98,0.0,0.0
+144,202512,PJ,MANU,Pix Saque,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,31,15,40,16420.0,0.0,16420.0
+145,202605,PJ,QRDN,Pix,Microempresa,N,P - Educacao,N,G2B,24,13,40,63136.47,0.0,0.0
+146,202610,PJ,MANU,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,6891,48608,880727,1492193873.21,0.0,0.0
+147,202610,PJ,DICT,Pix,Pequeno Porte,N,F - Construcao,N,G2B,652,871,1734,48370324.33,0.0,0.0
+148,202511,PJ,DICT,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,G2B,915,1504,2846,35092678.02,0.0,0.0
+149,202512,PJ,QRES,Pix,Microempresa,N,Q - Saude humana e servicos sociais,S,B2B,3291,3291,6742,26725565.9,0.0,0.0
+150,202511,PJ,QRES,Pix,Microempresa,N,J - Informação e comunicação,N,P2B,552697,18036,783464,61645399.9,0.0,0.0
+151,202510,PJ,DICT,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,447394,39732,918000,1095457963.54,0.0,0.0
+152,202508,PJ,INIC,Pix,Microempresa,N,F - Construcao,S,B2B,14,14,25,148843.26,0.0,0.0
+153,202607,PJ,N/D,NA,Microempresa,S,T - Servicos domesticos,N,P2B,365,349,439,198536.1,0.0,0.0
+154,202506,PJ,QRDN,Pix,Demais,N,B - Industrias extrativas,N,P2B,1682,123,2809,2990585.32,0.0,0.0
+155,202605,PJ,DICT,Pix,Demais,N,Q - Saude humana e servicos sociais,S,B2B,11348,11348,62494,3366866127.05,0.0,0.0
+156,202605,PJ,DICT,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,27846481,1468210,52247904,24948921589.55,0.0,0.0
+157,202510,PJ,N/D,NA,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,10291,9199,12553,26977938.62,0.0,0.0
+158,202502,PJ,DICT,Pix,Microempresa,S,F - Construcao,N,B2B,239596,120497,405230,558878933.0,0.0,0.0
+159,202509,PJ,DICT,Pix,Microempresa,N,J - Informação e comunicação,S,B2B,26764,26764,145605,729372401.11,0.0,0.0
+160,202504,PJ,N/D,NA,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,56,56,66,58501.48,0.0,0.0
+161,202507,PJ,QRDN,Pix,Microempresa,S,S - Outras atividades de servicos,N,P2B,935858,37693,1232255,63463345.16,0.0,0.0
+162,202608,PJ,MANU,Pix,Microempresa,N,C - Industrias de transformacao,N,P2B,245904,89180,611565,360276889.04,0.0,0.0
+163,202610,PJ,DICT,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,N,G2B,725,1244,3258,27336064.85,0.0,0.0
+164,202503,PJ,QRES,Pix,Demais,N,S - Outras atividades de servicos,N,P2B,3851315,89913,6120235,296989339.5,0.0,0.0
+165,202511,PJ,MANU,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,B2B,37428,83232,454727,2742361906.8,0.0,0.0
+166,202604,PJ,MANU,Pix,Microempresa,N,Q - Saude humana e servicos sociais,S,B2B,21407,21407,186258,332740664.86,0.0,0.0
+167,202607,PJ,DICT,Pix,Microempresa,S,T - Servicos domesticos,N,P2B,106520,18837,186808,53697410.28,0.0,0.0
+168,202601,PJ,QRDN,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",S,B2B,12,12,16,29806.55,0.0,0.0
+169,202506,PJ,QRES,Pix Saque,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,276,21,413,148675.99,0.0,148675.99
+170,202509,PF,APDN,Pix,NA,S,Pessoa fisica,N,B2P,77,86,116,1990.52,0.0,0.0
+171,202504,PJ,QRDN,Pix,Demais,N,I - Alojamento e alimentacao,N,B2B,375029,9146,768907,94765648.17,0.0,0.0
+172,202511,PJ,N/D,NA,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,803,3402,5503,4278796.29,0.0,0.0
+173,202602,PJ,QRDN,Pix Saque,Microempresa,N,N - Atividades administrativas e servicos complementares,S,B2B,25,25,176,79179.65,0.0,79179.65
+174,202511,PJ,DICT,Pix,Demais,N,D - Eletricidade e gas,N,B2B,5414,1307,8143,377562788.67,0.0,0.0
+175,202507,PJ,QRES,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,P2B,174054,2159,230837,26108724.02,0.0,0.0
+176,202608,PJ,DICT,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,1596,1596,8865,1948135886.21,0.0,0.0
+177,202601,PJ,MANU,Pix,Microempresa,N,D - Eletricidade e gas,S,B2B,12,12,19,313739.84,0.0,0.0
+178,202510,PJ,N/D,NA,Pequeno Porte,S,S - Outras atividades de servicos,N,B2B,18,32,111,6740.13,0.0,0.0
+179,202601,PJ,DICT,Pix,Pequeno Porte,S,P - Educacao,N,P2B,527,44,618,300425.68,0.0,0.0
+180,202603,PJ,QRDN,Pix,Demais,N,"H - Transporte, armazenagem e correio",N,P2B,4946406,2561,8863982,452451384.53,0.0,0.0
+181,202510,PJ,QRES,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,P2B,10025,846,12544,13911104.24,0.0,0.0
+182,202507,PJ,N/D,NA,Demais,N,S - Outras atividades de servicos,N,B2B,2672,8192,11676,11267279.38,0.0,0.0
+183,202503,PJ,QRDN,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,437267,32878,2081111,344844233.43,0.0,0.0
+184,202603,PJ,DICT,Pix,Microempresa,N,Q - Saude humana e servicos sociais,N,G2B,1558,5329,9534,60124779.8,0.0,0.0
+185,202607,PJ,MANU,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,P2G,19817,3347,25119,21989405.32,0.0,0.0
+186,202503,PJ,DICT,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,2167,3014,10364,139822293.7,0.0,0.0
+187,202511,PJ,QRDN,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,713,328,1006,171360.56,0.0,0.0
+188,202609,PJ,DICT,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,B2G,11509,2485,17361,76691205.47,0.0,0.0
+189,202606,PJ,MANU,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,3989,2117,11348,6154359.63,0.0,0.0
+190,202604,PJ,DICT,Pix,Microempresa,S,P - Educacao,N,B2B,152913,113783,261407,417351839.5,0.0,0.0
+191,202608,PJ,APDN,Pix,Microempresa,N,C - Industrias de transformacao,N,P2B,20986,9017,28270,586593.18,0.0,0.0
+192,202502,PJ,DICT,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",N,B2B,42347,11190,59227,838968976.23,0.0,0.0
+193,202503,PJ,N/D,NA,Microempresa,N,S - Outras atividades de servicos,N,P2B,5459,4366,6332,3825575.03,0.0,0.0
+194,202609,PJ,MANU,Pix,Microempresa,S,J - Informação e comunicação,N,G2B,60,75,91,235353.56,0.0,0.0
+195,202505,PJ,INIC,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,16,16,52,31838.2,0.0,0.0
+196,202607,PJ,QRDN,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,46493,10546,66149,5731096.62,0.0,0.0
+197,202502,PJ,QRDN,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,11921,440,17570,1506987.28,0.0,0.0
+198,202606,PJ,N/D,NA,Microempresa,S,J - Informação e comunicação,S,B2B,44,44,69,114091.8,0.0,0.0
+199,202504,PJ,QRDN,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,P2B,7198653,6398,22437839,1228085372.57,0.0,0.0
+200,202609,PJ,DICT,Pix,Pequeno Porte,N,S - Outras atividades de servicos,N,B2B,44596,9732,71327,172090712.33,0.0,0.0
+201,202610,PJ,APDN,Pix,Microempresa,N,P - Educacao,N,P2B,1234,706,1676,112942.51,0.0,0.0
+202,202511,PJ,APDN,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,153,165,274,28859.37,0.0,0.0
+203,202604,PJ,QRDN,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,20446,622,30177,2375336.89,0.0,0.0
+204,202502,PJ,QRDN,Pix,Demais,N,P - Educacao,S,B2B,29,29,189,2616086.96,0.0,0.0
+205,202506,PJ,DICT,Pix,Pequeno Porte,S,L - Atividades imobiliarias,N,B2B,21,12,36,192819.04,0.0,0.0
+206,202601,PJ,QRES,Pix,Microempresa,N,I - Alojamento e alimentacao,N,B2B,354518,57375,652737,84787097.16,0.0,0.0
+207,202512,PJ,DICT,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,55760,8722,86014,729501374.01,0.0,0.0
+208,202509,PJ,QRES,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,16878378,3459,32133654,6658053412.11,0.0,0.0
+209,202512,PJ,APDN,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,P2B,859,402,1054,46995.19,0.0,0.0
+210,202501,PJ,QRES,Pix,Pequeno Porte,S,S - Outras atividades de servicos,N,B2B,187,66,203,21887.03,0.0,0.0
+211,202503,PJ,DICT,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,27860,6011,72242,2160420049.91,0.0,0.0
+212,202606,PJ,QRDN,Pix,Pequeno Porte,N,J - Informação e comunicação,N,B2B,317480,5436,446558,105572296.87,0.0,0.0
+213,202501,PJ,QRES,Pix,Pequeno Porte,N,P - Educacao,N,P2B,86029,3151,103388,44559837.3,0.0,0.0
+214,202506,PJ,QRDN,Pix,Pequeno Porte,N,L - Atividades imobiliarias,S,B2B,24,24,71,664569.13,0.0,0.0
+215,202511,PJ,QRDN,Pix,Demais,N,I - Alojamento e alimentacao,S,B2B,40,40,177,366333.69,0.0,0.0
+216,202603,PJ,QRDN,Pix Saque,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,910,12,1118,415786.83,0.0,415786.83
+217,202508,PJ,MANU,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,10018,2197,45875,48391154.16,0.0,0.0
+218,202606,PJ,MANU,Pix,NA,N,Pessoa fisica,N,P2B,19,17,31,215005.91,0.0,0.0
+219,202601,PJ,QRES,Pix,Microempresa,S,Q - Saude humana e servicos sociais,N,B2B,884,445,1242,323607.02,0.0,0.0
+220,202505,PJ,QRDN,Pix Saque,Microempresa,N,N - Atividades administrativas e servicos complementares,N,B2B,21722,4865,36912,20438320.05,0.0,20438320.05
+221,202511,PJ,QRDN,NA,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,20,20,20,1679.66,0.0,0.0
+222,202502,PJ,N/D,NA,Microempresa,N,T - Servicos domesticos,N,B2B,32,85,139,6703.25,0.0,0.0
+223,202605,PJ,QRDN,NA,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,67,30,70,27645.49,0.0,0.0
+224,202607,PJ,DICT,Pix,Demais,N,D - Eletricidade e gas,S,B2B,237,237,1441,501817313.47,0.0,0.0
+225,202604,PJ,QRES,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",S,B2B,3364,3364,6683,4438201.12,0.0,0.0
+226,202507,PJ,DICT,Pix,Microempresa,S,L - Atividades imobiliarias,N,P2B,4827,636,6605,5565206.88,0.0,0.0
+227,202502,PJ,QRES,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",N,B2B,6061,1358,8237,2534580.92,0.0,0.0
+228,202606,PJ,QRES,Pix,Microempresa,N,L - Atividades imobiliarias,N,B2B,6019,2511,7658,17408770.28,0.0,0.0
+229,202505,PJ,N/D,NA,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,77,77,154,1106831.14,0.0,0.0
+230,202608,PJ,QRDN,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,20262,148,34851,1034869.82,0.0,0.0
+231,202605,PJ,DICT,Pix,Microempresa,S,F - Construcao,N,G2B,1234,1711,2400,6855933.36,0.0,0.0
+232,202605,PJ,N/D,NA,Demais,N,J - Informação e comunicação,N,P2B,7857,428,8650,3686652.66,0.0,0.0
+233,202606,PJ,DICT,Pix,Pequeno Porte,N,T - Servicos domesticos,N,P2B,87,16,173,122874.27,0.0,0.0
+234,202604,PJ,DICT,Pix,Demais,N,J - Informação e comunicação,S,B2B,4041,4041,30546,10137508739.39,0.0,0.0
+235,202604,PJ,MANU,Pix,Demais,N,F - Construcao,N,P2B,17772,9690,27804,509975850.95,0.0,0.0
+236,202605,PJ,QRES,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,848,284,1057,430281.68,0.0,0.0
+237,202511,PJ,N/D,NA,Demais,N,Q - Saude humana e servicos sociais,S,B2B,50,50,64,1367565.41,0.0,0.0
+238,202503,PJ,DICT,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,S,B2B,18295,18295,71300,58216827.22,0.0,0.0
+239,202502,PJ,MANU,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",N,B2B,4468,4551,29165,590994001.33,0.0,0.0
+240,202603,PJ,APDN,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,P2B,2117,1471,2545,118721.17,0.0,0.0
+241,202510,PJ,MANU,Pix,Microempresa,S,F - Construcao,S,B2B,5236,5236,28603,10923204.07,0.0,0.0
+242,202503,PJ,N/D,NA,Pequeno Porte,N,L - Atividades imobiliarias,N,P2B,359,323,391,2425568.83,0.0,0.0
+243,202501,PJ,DICT,Pix,Pequeno Porte,S,"R - Artes, cultura, esporte e recreacao",N,P2B,492,48,619,332573.59,0.0,0.0
+244,202607,PJ,N/D,NA,Demais,N,J - Informação e comunicação,N,B2B,1497,1197,6689,13587883.7,0.0,0.0
+245,202602,PJ,APDN,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,19,20,33,677.31,0.0,0.0
+246,202609,PJ,MANU,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,1735,488,2637,6469384.05,0.0,0.0
+247,202506,PJ,QRES,Pix,Microempresa,N,T - Servicos domesticos,N,B2B,44,31,64,17290.45,0.0,0.0
+248,202609,PJ,APES,Pix,Microempresa,S,S - Outras atividades de servicos,N,P2B,44,42,48,3664.22,0.0,0.0
+249,202604,PJ,QRES,Pix,Microempresa,S,L - Atividades imobiliarias,N,P2B,106,23,116,35779.18,0.0,0.0
+250,202604,PJ,DICT,Pix,Pequeno Porte,S,"R - Artes, cultura, esporte e recreacao",N,P2B,114,12,132,75777.38,0.0,0.0
+251,202503,PJ,QRDN,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,P2B,3853895,6284,9199571,351330065.35,0.0,0.0
+252,202608,PJ,N/D,NA,Demais,N,"H - Transporte, armazenagem e correio",N,P2B,1174,899,1432,9701534.46,0.0,0.0
+253,202606,PJ,QRES,Pix,Demais,N,C - Industrias de transformacao,N,B2B,60958,3157,84738,239512718.9,0.0,0.0
+254,202605,PJ,N/D,NA,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,11659,10014,13926,55609262.81,0.0,0.0
+255,202510,PJ,DICT,Pix,Demais,N,J - Informação e comunicação,S,B2B,3896,3896,26160,14814478330.39,0.0,0.0
+256,202510,PJ,QRES,Pix,Demais,N,J - Informação e comunicação,N,P2B,20489357,686,26114080,2372821540.33,0.0,0.0
+257,202508,PJ,DICT,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,107086,8442,142905,158112250.24,0.0,0.0
+258,202503,PJ,DICT,Pix,Pequeno Porte,S,"R - Artes, cultura, esporte e recreacao",N,P2B,539,42,791,287513.01,0.0,0.0
+259,202503,PJ,MANU,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,149,149,977,608558.04,0.0,0.0
+260,202609,PJ,MANU,Pix,Pequeno Porte,N,P - Educacao,N,P2B,27498,6562,46732,25333974.79,0.0,0.0
+261,202505,PJ,MANU,Pix,Pequeno Porte,S,Q - Saude humana e servicos sociais,N,P2B,64,20,95,30596.2,0.0,0.0
+262,202505,PJ,N/D,NA,Microempresa,S,F - Construcao,S,B2B,55,55,62,59321.84,0.0,0.0
+263,202511,PJ,QRDN,Pix,Demais,N,"H - Transporte, armazenagem e correio",N,P2B,4416422,5408,7383213,385983487.73,0.0,0.0
+264,202508,PJ,DICT,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,545216,68664,662457,992034355.77,0.0,0.0
+265,202607,PJ,DICT,Pix,Pequeno Porte,S,S - Outras atividades de servicos,N,B2B,231,51,279,350776.0,0.0,0.0
+266,202605,PJ,QRES,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,B2B,57754,8536,80835,52475664.21,0.0,0.0
+267,202501,PJ,DICT,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,22021,1650,28761,35270878.85,0.0,0.0
+268,202512,PJ,QRES,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",S,B2B,33,33,61,32121.49,0.0,0.0
+269,202606,PJ,DICT,Pix,Microempresa,N,C - Industrias de transformacao,N,G2B,2852,3807,7126,32743950.74,0.0,0.0
+270,202607,PJ,DICT,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,4041,5755,11065,74230487.09,0.0,0.0
+271,202503,PJ,MANU,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,73915,26823,110693,281399623.88,0.0,0.0
+272,202512,PJ,N/D,NA,Pequeno Porte,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,182,386,547,588851.99,0.0,0.0
+273,202509,PJ,DICT,Pix,Microempresa,N,P - Educacao,N,P2B,2354330,106752,3016208,1295197604.1,0.0,0.0
+274,202505,PJ,QRDN,Pix Saque,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,2812,881,4497,1864519.41,0.0,1864519.41
+275,202605,PJ,DICT,Pix,Pequeno Porte,N,D - Eletricidade e gas,S,B2B,22,22,69,690848.49,0.0,0.0
+276,202505,PJ,QRES,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,P2B,164320,2093,217795,22573679.44,0.0,0.0
+277,202512,PJ,N/D,NA,Microempresa,N,"H - Transporte, armazenagem e correio",S,B2B,218,218,385,3184893.25,0.0,0.0
+278,202503,PJ,MANU,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,119439,145653,1411750,4817966402.62,0.0,0.0
+279,202510,PJ,DICT,Pix,Microempresa,N,I - Alojamento e alimentacao,N,B2B,666550,194975,1848263,2209498044.11,0.0,0.0
+280,202604,PJ,DICT,Pix,Microempresa,N,B - Industrias extrativas,N,G2B,47,44,87,860144.05,0.0,0.0
+281,202506,PJ,DICT,Pix,Pequeno Porte,S,N - Atividades administrativas e servicos complementares,N,P2B,3945,274,5523,3411007.72,0.0,0.0
+282,202605,PJ,QRDN,Pix,Microempresa,S,I - Alojamento e alimentacao,N,B2B,479672,111381,807308,41916209.55,0.0,0.0
+283,202512,PJ,DICT,Pix,Demais,N,L - Atividades imobiliarias,N,P2B,123249,26771,152577,1214039277.32,0.0,0.0
+284,202508,PJ,QRDN,Pix,Microempresa,N,I - Alojamento e alimentacao,N,P2B,22692758,221434,53521967,2046117651.59,0.0,0.0
+285,202610,PJ,DICT,Pix,Demais,N,F - Construcao,S,B2B,9777,9777,61034,6996755827.55,0.0,0.0
+286,202601,PJ,MANU,Pix,Microempresa,S,S - Outras atividades de servicos,N,P2B,585163,200292,1054085,174103669.17,0.0,0.0
+287,202510,PJ,QRES,Pix,Microempresa,S,P - Educacao,N,B2B,11998,6284,16220,5483896.76,0.0,0.0
+288,202503,PJ,N/D,NA,Demais,N,I - Alojamento e alimentacao,N,P2B,319,282,348,499662.76,0.0,0.0
+289,202511,PJ,N/D,NA,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,2379,1622,2964,7822740.66,0.0,0.0
+290,202501,PJ,QRDN,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,N,B2B,19483,6058,36534,6797324.42,0.0,0.0
+291,202610,PJ,MANU,Pix,Demais,N,B - Industrias extrativas,N,G2B,16,39,114,2832401502.31,0.0,0.0
+292,202608,PJ,QRES,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,80,80,141,126972.06,0.0,0.0
+293,202507,PJ,INIC,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,122,122,465,1535508.2,0.0,0.0
+294,202504,PJ,QRDN,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,3374,587,4524,1169955.67,0.0,0.0
+295,202605,PJ,DICT,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,60392,9602,97179,460323198.56,0.0,0.0
+296,202608,PJ,MANU,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,4514,10808,270159,644298285.76,0.0,0.0
+297,202604,PJ,AUTO,Pix,Microempresa,N,S - Outras atividades de servicos,N,B2B,83,42,92,11075.91,0.0,0.0
+298,202508,PJ,QRDN,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,P2B,564478,13524,842045,25357987.03,0.0,0.0
+299,202512,PJ,DICT,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,G2B,76,98,150,439452.01,0.0,0.0
+300,202509,PJ,DICT,Pix,Microempresa,S,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,645,656,867,2004968.63,0.0,0.0
+301,202610,PJ,QRES,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,19803,185,25734,2747843.47,0.0,0.0
+302,202511,PJ,QRES,Pix,Demais,N,C - Industrias de transformacao,N,P2B,684222,5718,769587,269552101.92,0.0,0.0
+303,202602,PJ,N/D,NA,Pequeno Porte,N,S - Outras atividades de servicos,S,B2B,22,22,29,141032.26,0.0,0.0
+304,202501,PJ,QRES,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,P2B,7619,135,10359,384376.83,0.0,0.0
+305,202603,PF,DICT,Pix,NA,N,Pessoa fisica,N,G2P,9765,659048,736366,862877551.17,0.0,0.0
+306,202610,PJ,DICT,Pix,Pequeno Porte,S,F - Construcao,N,P2B,78,16,131,320395.72,0.0,0.0
+307,202601,PJ,N/D,NA,Microempresa,S,F - Construcao,S,B2B,81,81,110,150733.47,0.0,0.0
+308,202506,PJ,N/D,NA,Microempresa,N,"H - Transporte, armazenagem e correio",S,B2B,145,145,201,1856672.19,0.0,0.0
+309,202606,PJ,APDN,Pix,Demais,N,J - Informação e comunicação,N,P2B,2065,107,2289,107345.02,0.0,0.0
+310,202502,PJ,N/D,NA,Demais,N,P - Educacao,N,P2B,416,351,457,707868.43,0.0,0.0
+311,202607,PJ,N/D,NA,Microempresa,S,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,157,157,231,242210.45,0.0,0.0
+312,202501,PJ,DICT,Pix,Microempresa,N,P - Educacao,S,B2B,26591,26591,124144,436684129.3,0.0,0.0
+313,202506,PJ,DICT,Pix,Microempresa,N,D - Eletricidade e gas,N,P2B,1201,141,2001,9248871.77,0.0,0.0
+314,202504,PJ,N/D,NA,Pequeno Porte,S,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,30,43,182,47431.41,0.0,0.0
+315,202603,PJ,DICT,Pix,Pequeno Porte,N,F - Construcao,N,P2B,191682,36869,284178,1166448439.08,0.0,0.0
+316,202607,PJ,DICT,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,N,G2B,1693,2379,3282,10622190.82,0.0,0.0
+317,202502,PJ,MANU,Pix,Pequeno Porte,S,C - Industrias de transformacao,S,B2B,19,19,193,48552.76,0.0,0.0
+318,202503,PJ,QRDN,Pix,Microempresa,S,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,104,104,220,48166.37,0.0,0.0
+319,202509,PJ,QRES,Pix,Microempresa,S,P - Educacao,S,B2B,991,991,1786,1230355.01,0.0,0.0
+320,202505,PJ,QRDN,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,22643,6492,33343,3021344.13,0.0,0.0
+321,202505,PJ,N/D,NA,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,2503,18882,28654,2973262.43,0.0,0.0
+322,202503,PJ,QRDN,Pix,Demais,N,I - Alojamento e alimentacao,N,P2B,6030240,9851,9973639,537387559.43,0.0,0.0
+323,202503,PJ,MANU,Pix,Microempresa,N,Q - Saude humana e servicos sociais,S,B2B,16701,16701,129934,242758273.16,0.0,0.0
+324,202604,PJ,QRES,Pix,Microempresa,N,J - Informação e comunicação,N,P2B,589973,13527,808211,59920731.98,0.0,0.0
+325,202510,PF,MANU,Pix,NA,S,Pessoa fisica,N,G2P,1042,28893,32320,80833239.79,0.0,0.0
+326,202604,PJ,DICT,Pix,Microempresa,S,Q - Saude humana e servicos sociais,N,B2B,8021,9350,21309,27621426.29,0.0,0.0
+327,202512,PJ,QRES,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",N,B2B,23940,4161,36081,8597467.76,0.0,0.0
+328,202506,PJ,QRDN,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,5683,130,7440,881050.5,0.0,0.0
+329,202605,PJ,DICT,Pix,Pequeno Porte,S,J - Informação e comunicação,N,P2B,4221,25,4346,174555.41,0.0,0.0
+330,202511,PJ,AUTO,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,102,14,110,9525.45,0.0,0.0
+331,202512,PJ,QRES,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,1463,1463,3907,63571161.37,0.0,0.0
+332,202608,PJ,DICT,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,G2B,1268,1099,3000,38665972.7,0.0,0.0
+333,202606,PJ,QRDN,Pix,Microempresa,N,J - Informação e comunicação,S,B2B,857,857,2703,3340176.38,0.0,0.0
+334,202607,PJ,N/D,NA,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,433,433,791,58065339.38,0.0,0.0
+335,202606,PJ,MANU,Pix,Microempresa,N,J - Informação e comunicação,N,G2B,419,467,902,6141597.91,0.0,0.0
+336,202506,PJ,QRDN,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,P2B,24625,230,34515,1212270.23,0.0,0.0
+337,202505,PJ,QRDN,Pix,Microempresa,N,C - Industrias de transformacao,N,P2B,7016376,43968,13629210,391674611.07,0.0,0.0
+338,202601,PJ,QRDN,Pix,Demais,N,C - Industrias de transformacao,N,B2B,289639,4676,661216,4114859736.51,0.0,0.0
+339,202603,PJ,MANU,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,118,222,3103,2958217.21,0.0,0.0
+340,202608,PJ,DICT,Pix,Microempresa,S,C - Industrias de transformacao,N,G2B,1319,1604,2214,5646122.49,0.0,0.0
+341,202602,PJ,DICT,Pix,Demais,N,D - Eletricidade e gas,S,B2B,240,240,1515,467974506.41,0.0,0.0
+342,202605,PJ,DICT,Pix,Microempresa,S,C - Industrias de transformacao,S,B2B,43826,43826,173183,105002170.07,0.0,0.0
+343,202501,PJ,QRES,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,7802215,478,9867580,1164924377.49,0.0,0.0
+344,202608,PJ,QRDN,Pix,Microempresa,N,S - Outras atividades de servicos,N,P2B,2666284,52578,3978735,312828914.55,0.0,0.0
+345,202601,PJ,QRDN,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,B2B,425694,38578,798724,404428712.11,0.0,0.0
+346,202508,PF,APDN,Pix,NA,N,Pessoa fisica,S,P2P,624,624,854,31725.16,0.0,0.0
+347,202509,PJ,QRDN,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,P2B,2390284,11765,4340040,186066681.81,0.0,0.0
+348,202609,PJ,QRDN,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,56964200,15647,405926459,12311636634.87,0.0,0.0
+349,202503,PJ,DICT,Pix,Microempresa,N,Q - Saude humana e servicos sociais,N,G2B,1005,3568,5545,30169397.27,0.0,0.0
+350,202508,PJ,DICT,Pix,Microempresa,N,F - Construcao,N,G2B,1353,1908,3538,35528108.25,0.0,0.0
+351,202505,PJ,DICT,Pix,Pequeno Porte,N,T - Servicos domesticos,N,B2B,29,12,48,182386.64,0.0,0.0
+352,202508,PJ,N/D,NA,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,390,1084,1510,1366268.5,0.0,0.0
+353,202610,PJ,AUTO,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,P2B,16381,1665,17404,2593206.62,0.0,0.0
+354,202512,PJ,N/D,NA,Microempresa,N,Q - Saude humana e servicos sociais,N,B2B,3587,26983,45938,12612793.6,0.0,0.0
+355,202501,PJ,QRES,Pix,Demais,N,J - Informação e comunicação,N,P2B,17282534,637,21737944,1997891935.3,0.0,0.0
+356,202610,PJ,DICT,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,B2B,55658,16475,87758,695325418.08,0.0,0.0
+357,202501,PJ,DICT,Pix,Demais,N,I - Alojamento e alimentacao,N,G2B,55,56,96,1519053.62,0.0,0.0
+358,202511,PJ,QRES,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,495,244,665,259421.01,0.0,0.0
+359,202506,PJ,QRES,Pix,Microempresa,N,S - Outras atividades de servicos,S,B2B,3468,3468,7913,13272915.46,0.0,0.0
+360,202508,PJ,DICT,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,10814,4044,23789,38544338.73,0.0,0.0
+361,202501,PJ,QRES,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",N,P2B,627758,3684,2925306,210028239.2,0.0,0.0
+362,202502,PJ,DICT,Pix,Microempresa,N,J - Informação e comunicação,N,G2B,1895,1687,3543,10351046.52,0.0,0.0
+363,202601,PJ,N/D,NA,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,6565,27169,47156,50722504.38,0.0,0.0
+364,202510,PJ,DICT,Pix,NA,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,406,24,537,149150.25,0.0,0.0
+365,202503,PJ,MANU,Pix,Microempresa,N,P - Educacao,N,B2B,21492,41979,146284,953721075.45,0.0,0.0
+366,202610,PJ,MANU,Pix,Demais,N,P - Educacao,S,B2B,2958,2958,84217,2469717704.75,0.0,0.0
+367,202602,PJ,AUTO,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,1093,24,1389,831782038.96,0.0,0.0
+368,202508,PJ,QRDN,Pix,Demais,N,"H - Transporte, armazenagem e correio",S,B2B,75,75,333,33824004.36,0.0,0.0
+369,202505,PJ,INIC,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,20,20,72,786582.01,0.0,0.0
+370,202504,PJ,N/D,NA,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,P2B,2237,1476,2632,5734382.79,0.0,0.0
+371,202502,PJ,DICT,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,24764,9866,44954,389511254.24,0.0,0.0
+372,202510,PJ,MANU,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,S,B2B,5477,5477,74198,203337186.77,0.0,0.0
+373,202607,PJ,QRES,Pix,Pequeno Porte,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,60,60,172,1071021.94,0.0,0.0
+374,202505,PJ,N/D,NA,Pequeno Porte,N,P - Educacao,S,B2B,23,23,35,184345.49,0.0,0.0
+375,202501,PJ,MANU,Pix,Microempresa,S,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,22,26,48,59718.3,0.0,0.0
+376,202610,PJ,N/D,NA,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,300,293,335,185703.58,0.0,0.0
+377,202508,PJ,DICT,Pix,Microempresa,N,J - Informação e comunicação,N,B2B,290669,117091,503939,2036964278.54,0.0,0.0
+378,202606,PJ,DICT,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,P2B,287350,25315,475920,702568190.81,0.0,0.0
+379,202606,PJ,MANU,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,8460,2921,19256,434839791.73,0.0,0.0
+380,202504,PJ,QRDN,Pix,Demais,N,C - Industrias de transformacao,N,P2B,1561432,4314,2410367,714447285.71,0.0,0.0
+381,202602,PJ,AUTO,Pix,Demais,N,J - Informação e comunicação,N,B2B,27884,30,28819,2587836.44,0.0,0.0
+382,202503,PJ,MANU,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",S,B2B,1203,1203,46677,39710476.49,0.0,0.0
+383,202501,PJ,QRDN,Pix,Microempresa,N,F - Construcao,N,B2B,18005,4425,27074,11538933.82,0.0,0.0
+384,202606,PJ,DICT,Pix,Microempresa,S,S - Outras atividades de servicos,S,B2B,84778,84778,391261,181009930.0,0.0,0.0
+385,202605,PJ,QRDN,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,16604,16604,47106,57608366.24,0.0,0.0
+386,202601,PF,APES,Pix,NA,N,Pessoa fisica,S,P2P,43,43,97,632.48,0.0,0.0
+387,202603,PJ,INIC,Pix,Microempresa,S,F - Construcao,N,P2B,16,16,53,14271.99,0.0,0.0
+388,202503,PJ,QRES,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,B2B,91409,19635,144849,83336098.61,0.0,0.0
+389,202607,PJ,QRDN,Pix,Microempresa,S,F - Construcao,N,B2B,12220,3740,17121,3092449.71,0.0,0.0
+390,202606,PJ,MANU,Pix,Microempresa,N,P - Educacao,N,P2B,272894,57129,418735,157555574.25,0.0,0.0
+391,202602,PJ,APDN,Pix,Microempresa,N,I - Alojamento e alimentacao,N,P2B,43893,30936,56518,1903833.35,0.0,0.0
+392,202511,PJ,QRDN,Pix Saque,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,5694,511,9292,1741634.63,0.0,1741634.63
+393,202509,PF,INIC,Pix,NA,N,Pessoa fisica,N,P2P,60,60,155,103010.78,0.0,0.0
+394,202504,PJ,QRDN,Pix,Demais,N,S - Outras atividades de servicos,N,P2B,2958238,26973,5000807,577018175.3,0.0,0.0
+395,202504,PJ,N/D,NA,Microempresa,N,S - Outras atividades de servicos,N,B2B,2272,15591,25660,4597276.23,0.0,0.0
+396,202602,PJ,QRES,Pix,Pequeno Porte,N,B - Industrias extrativas,N,B2B,431,155,751,675548.5,0.0,0.0
+397,202504,PJ,DICT,Pix,Pequeno Porte,S,P - Educacao,N,P2B,907,77,1099,397244.29,0.0,0.0
+398,202509,PJ,DICT,Pix,Pequeno Porte,S,J - Informação e comunicação,N,B2B,239,92,357,714396.61,0.0,0.0
+399,202512,PJ,QRES,Pix,Microempresa,S,I - Alojamento e alimentacao,N,B2B,181540,84763,276506,18151684.5,0.0,0.0
+400,202509,PJ,QRDN,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,3570,3570,7174,2051477.29,0.0,0.0
+401,202511,PJ,QRES,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,5711,5711,11960,48363651.53,0.0,0.0
+402,202606,PJ,QRDN,Pix,Pequeno Porte,N,B - Industrias extrativas,N,B2B,169,81,286,887593.37,0.0,0.0
+403,202608,PJ,MANU,NA,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,12,15,19,6398.47,0.0,0.0
+404,202506,PJ,MANU,Pix,Pequeno Porte,S,N - Atividades administrativas e servicos complementares,N,B2B,75,90,332,328311.65,0.0,0.0
+405,202608,PJ,MANU,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,119710,88475,3052409,55804518861.94,0.0,0.0
+406,202610,PJ,DICT,Pix,Pequeno Porte,N,L - Atividades imobiliarias,S,B2B,3589,3589,17532,297635886.61,0.0,0.0
+407,202512,PJ,DICT,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,3869967,374858,6360345,5481264158.16,0.0,0.0
+408,202506,PJ,N/D,NA,Microempresa,N,J - Informação e comunicação,S,B2B,167,167,240,807122.59,0.0,0.0
+409,202510,PJ,QRDN,Pix,Pequeno Porte,N,B - Industrias extrativas,N,B2B,182,68,291,702807.63,0.0,0.0
+410,202607,PJ,N/D,NA,Microempresa,S,C - Industrias de transformacao,S,B2B,193,193,299,173112.12,0.0,0.0
+411,202610,PJ,QRDN,Pix,Microempresa,S,F - Construcao,N,B2B,13736,4153,19580,3536915.01,0.0,0.0
+412,202604,PJ,DICT,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,G2B,542,659,1771,154984267.26,0.0,0.0
+413,202502,PJ,MANU,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,76584,9265,152367,886823010.31,0.0,0.0
+414,202604,PJ,DICT,Pix,Demais,N,L - Atividades imobiliarias,N,B2B,70612,27075,113066,1868111673.66,0.0,0.0
+415,202511,PJ,QRES,Pix,Demais,N,F - Construcao,N,B2B,2379,957,3295,20583318.61,0.0,0.0
+416,202511,PJ,QRES,Pix,Pequeno Porte,N,S - Outras atividades de servicos,N,B2B,11549,4858,14591,5090090.68,0.0,0.0
+417,202511,PJ,DICT,Pix,Demais,N,S - Outras atividades de servicos,N,G2B,1243,1382,2431,233104717.91,0.0,0.0
+418,202606,PJ,MANU,Pix,Microempresa,S,J - Informação e comunicação,N,G2B,47,55,64,188036.51,0.0,0.0
+419,202512,PJ,N/D,NA,Microempresa,N,S - Outras atividades de servicos,S,B2B,252,252,440,757607.34,0.0,0.0
+420,202605,PJ,QRES,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",S,B2B,255,255,444,284266.89,0.0,0.0
+421,202505,PF,INIC,Pix,NA,N,Pessoa fisica,S,P2P,134530,134530,315960,211377869.86,0.0,0.0
+422,202602,PJ,INIC,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,S,B2B,18,18,34,33038.22,0.0,0.0
+423,202601,PJ,MANU,Pix,Pequeno Porte,N,P - Educacao,N,G2B,41,96,211,2449152.72,0.0,0.0
+424,202609,PJ,DICT,Pix,Pequeno Porte,S,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,248,43,737,534113.15,0.0,0.0
+425,202603,PJ,DICT,Pix,Pequeno Porte,S,F - Construcao,S,B2B,18,18,73,251870.71,0.0,0.0
+426,202603,PJ,DICT,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,27530222,1469141,51940638,25158065704.12,0.0,0.0
+427,202602,PJ,DICT,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,G2B,65,85,114,311190.98,0.0,0.0
+428,202507,PJ,QRES,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,6753685,91297,10600713,1365412463.03,0.0,0.0
+429,202512,PJ,QRDN,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,153,288,410,123406.94,0.0,0.0
+430,202508,PJ,QRES,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,G2G,11,11,25,30600.77,0.0,0.0
+431,202509,PJ,QRDN,Pix Saque,Microempresa,N,C - Industrias de transformacao,N,P2B,1998,44,3284,468280.1,0.0,468280.1
+432,202607,PF,QRDN,Pix,NA,S,Pessoa fisica,N,G2P,22,31,40,9449.2,0.0,0.0
+433,202604,PJ,MANU,Pix,Microempresa,N,D - Eletricidade e gas,N,B2B,53,59,90,5182802.55,0.0,0.0
+434,202601,PJ,QRDN,Pix,Microempresa,N,I - Alojamento e alimentacao,N,B2B,1422953,202430,4531627,395948210.05,0.0,0.0
+435,202606,PJ,DICT,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",N,B2B,22542,7149,37136,245854495.5,0.0,0.0
+436,202609,PJ,AUTO,Pix,Microempresa,S,P - Educacao,N,P2B,1187,318,1265,218750.91,0.0,0.0
+437,202506,PJ,DICT,Pix,Microempresa,N,B - Industrias extrativas,N,G2B,36,37,66,490739.62,0.0,0.0
+438,202509,PJ,DICT,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,2284,3191,5626,10842600.36,0.0,0.0
+439,202503,PJ,QRDN,Pix,Demais,N,D - Eletricidade e gas,N,B2B,374252,239,556962,276190535.08,0.0,0.0
+440,202502,PJ,QRDN,Pix,Microempresa,S,C - Industrias de transformacao,N,P2B,917899,19102,1444282,30982030.78,0.0,0.0
+441,202602,PJ,APDN,Pix,Microempresa,N,I - Alojamento e alimentacao,N,B2B,52,60,67,3184.23,0.0,0.0
+442,202609,PF,QRES,Pix,NA,S,Pessoa fisica,N,G2P,31,36,39,14898.87,0.0,0.0
+443,202604,PJ,DICT,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,P2B,2668,84,4139,496549.18,0.0,0.0
+444,202511,PJ,MANU,Pix,Pequeno Porte,N,B - Industrias extrativas,S,B2B,130,130,870,11459113.27,0.0,0.0
+445,202610,PJ,DICT,Pix,Microempresa,N,P - Educacao,N,B2B,307785,117521,503014,1531698683.97,0.0,0.0
+446,202604,PJ,QRES,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",S,B2B,55,55,136,8261902.32,0.0,0.0
+447,202608,PJ,QRDN,Pix,Demais,N,I - Alojamento e alimentacao,S,B2B,50,50,207,2347973.17,0.0,0.0
+448,202608,PJ,MANU,Pix,Demais,N,B - Industrias extrativas,S,B2B,453,453,3847,47677570707.88,0.0,0.0
+449,202609,PJ,DICT,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,553182,73182,681420,1288839259.45,0.0,0.0
+450,202504,PJ,QRES,Pix,Pequeno Porte,S,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,52,19,67,38226.94,0.0,0.0
+451,202610,PJ,APDN,Pix,Microempresa,S,I - Alojamento e alimentacao,N,P2B,34362,23664,44256,1102231.05,0.0,0.0
+452,202608,PJ,INIC,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,S,B2B,13,13,45,60376.07,0.0,0.0
+453,202610,PJ,QRES,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,B2B,63362,9545,90485,60092115.8,0.0,0.0
+454,202609,PJ,N/D,NA,Microempresa,S,J - Informação e comunicação,N,B2B,989,10917,21929,2050966.94,0.0,0.0
+455,202508,PJ,DICT,Pix,Microempresa,N,S - Outras atividades de servicos,N,B2B,296409,95605,487603,737452478.61,0.0,0.0
+456,202609,PJ,QRDN,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,B2B,16076,1774,19569,40555211.9,0.0,0.0
+457,202603,PJ,APDN,Pix,Microempresa,S,C - Industrias de transformacao,N,P2B,2857,1869,3539,63114.75,0.0,0.0
+458,202504,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,G2B,515,570,806,9608380.42,0.0,0.0
+459,202511,PJ,APDN,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,P2B,2729,1357,3471,101477.77,0.0,0.0
+460,202503,PJ,MANU,Pix,Pequeno Porte,S,N - Atividades administrativas e servicos complementares,N,P2B,353,121,1067,390016.42,0.0,0.0
+461,202601,PJ,MANU,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",S,B2B,8842,8842,77605,21247102.01,0.0,0.0
+462,202609,PJ,MANU,Pix,Demais,N,J - Informação e comunicação,N,P2B,14930,2079,24643,65117256.37,0.0,0.0
+463,202604,PJ,DICT,Pix,Microempresa,N,I - Alojamento e alimentacao,N,P2B,7379681,280543,11974641,2296806567.73,0.0,0.0
+464,202508,PJ,QRDN,Pix Saque,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,194,194,2856,836564.02,0.0,836564.02
+465,202605,PJ,DICT,Pix,Microempresa,S,S - Outras atividades de servicos,S,B2B,84909,84909,397443,182045263.86,0.0,0.0
+466,202507,PJ,QRES,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,185,185,430,2253640.59,0.0,0.0
+467,202610,PJ,QRES,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,P2B,876499,18349,1234853,95012996.91,0.0,0.0
+468,202601,PJ,QRDN,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,B2B,2246919,11841,6090172,4612324357.82,0.0,0.0
+469,202508,PJ,DICT,Pix,Pequeno Porte,N,D - Eletricidade e gas,N,P2B,486,53,630,811776.37,0.0,0.0
+470,202502,PJ,QRES,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,26854,405,31387,21309132.43,0.0,0.0
+471,202509,PJ,QRES,Pix,Pequeno Porte,S,C - Industrias de transformacao,N,B2B,248,46,304,64617.03,0.0,0.0
+472,202601,PJ,MANU,Pix,Microempresa,N,I - Alojamento e alimentacao,N,B2B,42106,166222,3048205,1809667722.72,0.0,0.0
+473,202603,PJ,DICT,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,N,G2B,257,272,933,3375144.39,0.0,0.0
+474,202508,PJ,QRES,Pix,Microempresa,S,I - Alojamento e alimentacao,S,B2B,4912,4912,12843,6397272.7,0.0,0.0
+475,202505,PJ,N/D,NA,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,9955,7807,11848,20079728.84,0.0,0.0
+476,202607,PJ,AUTO,Pix,Pequeno Porte,N,S - Outras atividades de servicos,N,P2B,900,47,951,91008.12,0.0,0.0
+477,202503,PJ,MANU,Pix,Microempresa,N,L - Atividades imobiliarias,N,P2B,85512,22675,113578,223201749.63,0.0,0.0
+478,202507,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,P2B,1276136,65160,1586481,587824571.06,0.0,0.0
+479,202604,PJ,DICT,Pix,Microempresa,S,J - Informação e comunicação,N,B2B,118999,72343,216233,309861994.03,0.0,0.0
+480,202506,PJ,DICT,Pix,Microempresa,N,J - Informação e comunicação,N,P2B,1402099,74654,1710175,569158454.85,0.0,0.0
+481,202507,PJ,DICT,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,S,B2B,19622,19622,76760,66200811.17,0.0,0.0
+482,202603,PJ,QRES,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",S,B2B,125,125,315,1112390.43,0.0,0.0
+483,202503,PJ,QRES,Pix,Demais,N,C - Industrias de transformacao,S,B2B,604,604,2191,54150893.0,0.0,0.0
+484,202606,PJ,N/D,NA,Demais,N,D - Eletricidade e gas,N,P2B,21,18,21,323794.99,0.0,0.0
+485,202502,PJ,QRDN,Pix,Microempresa,S,P - Educacao,N,B2B,8346,3714,11532,3182166.41,0.0,0.0
+486,202601,PJ,QRES,Pix,Microempresa,S,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,19956,8470,30136,9602899.23,0.0,0.0
+487,202501,PJ,QRDN,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,9022,9022,24116,22663841.01,0.0,0.0
+488,202504,PJ,N/D,NA,Microempresa,N,T - Servicos domesticos,N,B2B,31,88,156,8567.96,0.0,0.0
+489,202505,PJ,N/D,NA,Demais,N,B - Industrias extrativas,N,P2B,31,30,34,922292.32,0.0,0.0
+490,202507,PJ,DICT,Pix,Pequeno Porte,S,N - Atividades administrativas e servicos complementares,N,P2B,4003,283,6113,3517001.56,0.0,0.0
+491,202505,PJ,DICT,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,630976,37827,1106503,1100172949.86,0.0,0.0
+492,202608,PJ,QRES,Pix,Demais,N,D - Eletricidade e gas,S,B2B,25,25,57,540054.31,0.0,0.0
+493,202506,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",S,B2B,17435,17435,90855,250539314.06,0.0,0.0
+494,202609,PJ,AUTO,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",N,B2B,118,42,131,28176.6,0.0,0.0
+495,202607,PJ,N/D,NA,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,12,11,15,35530.72,0.0,0.0
+496,202508,PJ,N/D,NA,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,132,348,571,75865.38,0.0,0.0
+497,202602,PJ,DICT,Pix,Demais,N,I - Alojamento e alimentacao,N,B2B,36944,7813,80923,662052642.07,0.0,0.0
+498,202603,PJ,QRDN,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,B2B,264550,6985,585767,125549614.22,0.0,0.0
+499,202602,PJ,DICT,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,S,B2B,69,69,575,644637.38,0.0,0.0
+500,202601,PJ,DICT,Pix,Microempresa,N,P - Educacao,N,G2B,653,855,1310,5623368.19,0.0,0.0
+501,202601,PJ,MANU,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",S,B2B,1838,1838,149983,3707998745.1,0.0,0.0
+502,202602,PJ,QRDN,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,725435,43011,3671260,523890918.26,0.0,0.0
+503,202601,PJ,DICT,Pix,Microempresa,S,I - Alojamento e alimentacao,N,P2B,4967335,271515,8003209,988048957.9,0.0,0.0
+504,202608,PJ,MANU,Pix,Microempresa,S,Q - Saude humana e servicos sociais,S,B2B,276,276,1541,454600.88,0.0,0.0
+505,202504,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,P2B,1248260,62865,1552910,530974046.9,0.0,0.0
+506,202507,PJ,QRDN,Pix,Microempresa,S,P - Educacao,S,B2B,85,85,234,41793.27,0.0,0.0
+507,202505,PJ,DICT,Pix,Microempresa,N,L - Atividades imobiliarias,S,B2B,11636,11636,55944,400016486.66,0.0,0.0
+508,202505,PJ,N/D,NA,Pequeno Porte,N,I - Alojamento e alimentacao,N,B2B,1186,4192,7039,3001776.16,0.0,0.0
+509,202506,PJ,DICT,Pix,Microempresa,S,C - Industrias de transformacao,N,P2B,2323542,247145,3305472,960243710.9,0.0,0.0
+510,202512,PJ,QRDN,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",S,B2B,54,54,227,1361204.85,0.0,0.0
+511,202509,PJ,DICT,Pix,Microempresa,N,T - Servicos domesticos,S,B2B,119,119,455,594767.55,0.0,0.0
+512,202511,PJ,QRES,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,1211,191,1817,1642854.06,0.0,0.0
+513,202602,PJ,DICT,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",S,B2B,2353,2353,7124,5755929.09,0.0,0.0
+514,202608,PJ,MANU,Pix,Demais,N,P - Educacao,N,B2B,6706,6515,74333,1180748920.33,0.0,0.0
+515,202608,PJ,MANU,Pix,Microempresa,N,S - Outras atividades de servicos,N,G2B,163,244,424,1616470.19,0.0,0.0
+516,202602,PJ,QRDN,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",S,B2B,393,393,1065,1035074.8,0.0,0.0
+517,202508,PF,APDN,Pix,NA,S,Pessoa fisica,S,P2P,211,211,250,4957.39,0.0,0.0
+518,202504,PJ,QRDN,Pix,Demais,N,Q - Saude humana e servicos sociais,N,B2B,53523,5756,77738,37868677.16,0.0,0.0
+519,202503,PJ,N/D,NA,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,82,82,125,69112839.61,0.0,0.0
+520,202504,PJ,QRDN,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,151,151,690,20273246.12,0.0,0.0
+521,202607,PJ,MANU,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,87537,34981,137651,391064647.33,0.0,0.0
+522,202512,PJ,N/D,NA,Microempresa,N,F - Construcao,S,B2B,212,212,294,2444757.61,0.0,0.0
+523,202512,PJ,APDN,Pix,Microempresa,N,J - Informação e comunicação,N,P2B,503,224,626,24142.46,0.0,0.0
+524,202506,PJ,N/D,NA,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,2044,2044,3057,13627902.76,0.0,0.0
+525,202503,PJ,QRDN,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,B2B,52888,2396,77729,17046898.97,0.0,0.0
+526,202601,PJ,QRDN,Pix,Microempresa,S,F - Construcao,N,P2B,176129,5853,256099,10407362.6,0.0,0.0
+527,202503,PJ,MANU,Pix,Demais,N,L - Atividades imobiliarias,N,B2B,20144,19948,76336,2149713496.28,0.0,0.0
+528,202502,PJ,N/D,NA,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,7207,6706,8624,24465999.33,0.0,0.0
+529,202609,PJ,N/D,NA,Pequeno Porte,N,C - Industrias de transformacao,N,P2B,2646,2475,3139,11821983.72,0.0,0.0
+530,202504,PJ,MANU,Pix,Microempresa,N,S - Outras atividades de servicos,N,B2B,22095,35043,156460,251615277.29,0.0,0.0
+531,202512,PJ,QRES,Pix,Demais,N,D - Eletricidade e gas,N,B2B,1463174,295,2381733,1172715519.75,0.0,0.0
+532,202605,PJ,N/D,NA,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,950,950,1548,12677226.54,0.0,0.0
+533,202507,PJ,MANU,Pix,Microempresa,S,Q - Saude humana e servicos sociais,S,B2B,215,215,1426,569327.23,0.0,0.0
+534,202504,PJ,QRES,Pix,Microempresa,N,I - Alojamento e alimentacao,S,B2B,5945,5945,18522,36421855.79,0.0,0.0
+535,202605,PJ,QRES,Pix,Microempresa,S,F - Construcao,N,P2B,217076,20957,305233,29179660.69,0.0,0.0
+536,202511,PJ,APDN,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,112,28,138,7241.89,0.0,0.0
+537,202603,PJ,DICT,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",S,B2B,44944,44944,237350,2013848478.81,0.0,0.0
+538,202504,PJ,DICT,Pix,Microempresa,S,P - Educacao,N,P2B,835953,100936,1085685,311582706.75,0.0,0.0
+539,202501,PJ,DICT,Pix,Pequeno Porte,S,F - Construcao,N,P2B,1755,301,2281,2019894.49,0.0,0.0
+540,202512,PF,DICT,Pix,NA,N,Pessoa fisica,S,P2P,63627125,63627125,375224835,213148577497.9,0.0,0.0
+541,202501,PJ,N/D,NA,Demais,N,F - Construcao,S,B2B,41,41,58,6334698.78,0.0,0.0
+542,202606,PJ,MANU,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,24660,8071,117487,76826881.74,0.0,0.0
+543,202506,PJ,DICT,Pix,Microempresa,N,L - Atividades imobiliarias,N,B2B,141717,46840,216623,1087986431.9,0.0,0.0
+544,202508,PJ,DICT,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,N,G2B,220,378,1150,3240169.93,0.0,0.0
+545,202604,PJ,DICT,Pix,Microempresa,N,C - Industrias de transformacao,N,P2B,3535266,288253,5176442,4551026908.57,0.0,0.0
+546,202608,PJ,AUTO,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,P2B,12743,1350,13583,2034760.48,0.0,0.0
+547,202606,PJ,MANU,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",S,B2B,13103,13103,304834,630705852.26,0.0,0.0
+548,202503,PJ,MANU,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,9203,4187,21222,65900063.45,0.0,0.0
+549,202506,PJ,QRDN,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,1051,145,1321,744997.21,0.0,0.0
+550,202601,PJ,MANU,Pix,Demais,N,J - Informação e comunicação,N,B2B,13424,9347,105256,6521700164.9,0.0,0.0
+551,202602,PJ,QRDN,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,7276,134,8877,984735.54,0.0,0.0
+552,202512,PJ,DICT,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,N,G2B,616,1041,2208,23791357.24,0.0,0.0
+553,202508,PJ,INIC,Pix,Microempresa,S,C - Industrias de transformacao,S,B2B,21,21,57,24546.18,0.0,0.0
+554,202508,PJ,QRES,Pix,Microempresa,S,J - Informação e comunicação,N,P2B,72516,6288,90639,7350208.59,0.0,0.0
+555,202512,PJ,MANU,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,N,B2B,9201,33809,602568,651319496.18,0.0,0.0
+556,202511,PJ,QRES,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,B2B,62630,28162,86419,12380876.03,0.0,0.0
+557,202609,PJ,N/D,NA,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,60110,48999,73367,158138861.17,0.0,0.0
+558,202510,PJ,MANU,Pix,NA,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,63,11,90,5151.39,0.0,0.0
+559,202512,PJ,APDN,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,274,143,358,19022.69,0.0,0.0
+560,202604,PJ,N/D,NA,Pequeno Porte,S,I - Alojamento e alimentacao,N,B2B,11,17,52,3179.57,0.0,0.0
+561,202601,PJ,QRES,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,305368,4289,549778,72137995.24,0.0,0.0
+562,202603,PJ,MANU,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,2381,574,3449,4708946.19,0.0,0.0
+563,202604,PJ,APES,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,721,331,884,39220.68,0.0,0.0
+564,202502,PJ,DICT,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,314453,78122,524317,5172809548.99,0.0,0.0
+565,202602,PJ,N/D,NA,Microempresa,N,P - Educacao,S,B2B,143,143,189,1110765.84,0.0,0.0
+566,202610,PJ,MANU,NA,Microempresa,N,J - Informação e comunicação,N,B2B,13,18,27,55021.62,0.0,0.0
+567,202609,PJ,QRDN,Pix,Demais,N,N - Atividades administrativas e servicos complementares,S,B2B,161,161,1787,50216582.34,0.0,0.0
+568,202603,PJ,MANU,Pix,Pequeno Porte,N,F - Construcao,N,P2B,17839,10270,39537,152270929.18,0.0,0.0
+569,202602,PJ,DICT,Pix,Microempresa,N,T - Servicos domesticos,S,B2B,142,142,534,736467.13,0.0,0.0
+570,202503,PJ,QRES,Pix,Microempresa,S,T - Servicos domesticos,S,B2B,48,48,131,51819.65,0.0,0.0
+571,202604,PJ,MANU,Pix,Pequeno Porte,S,F - Construcao,N,B2B,16,25,83,410086.25,0.0,0.0
+572,202509,PJ,MANU,Pix,Microempresa,N,J - Informação e comunicação,N,P2B,256584,31536,366487,107239781.35,0.0,0.0
+573,202604,PJ,N/D,NA,Microempresa,S,I - Alojamento e alimentacao,N,P2B,11291,10589,13683,6015543.51,0.0,0.0
+574,202512,PJ,MANU,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,G2B,40,94,171,2767841.81,0.0,0.0
+575,202609,PJ,AUTO,Pix,Pequeno Porte,N,J - Informação e comunicação,N,P2B,3014,131,3078,181202.0,0.0,0.0
+576,202607,PJ,DICT,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,1139586,356671,2416195,13001661658.39,0.0,0.0
+577,202511,PJ,MANU,Pix,Demais,N,P - Educacao,N,P2B,57004,11496,81271,41355784.3,0.0,0.0
+578,202602,PJ,N/D,NA,Microempresa,S,J - Informação e comunicação,N,P2B,1169,1115,1394,855304.52,0.0,0.0
+579,202607,PJ,QRES,Pix,Microempresa,N,L - Atividades imobiliarias,S,B2B,1190,1190,2819,16725026.94,0.0,0.0
+580,202602,PJ,QRES,Pix,Microempresa,N,B - Industrias extrativas,N,B2B,526,191,917,1176602.88,0.0,0.0
+581,202608,PJ,QRDN,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,84192,1502,131980,61476080.68,0.0,0.0
+582,202508,PJ,QRDN,Pix,Microempresa,N,S - Outras atividades de servicos,N,G2B,12,12,19,6987.93,0.0,0.0
+583,202501,PJ,MANU,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,254,485,2563,2259975.37,0.0,0.0
+584,202503,PJ,QRES,Pix,Demais,N,"H - Transporte, armazenagem e correio",S,B2B,227,227,1077,39857027.47,0.0,0.0
+585,202512,PJ,N/D,NA,Demais,N,P - Educacao,N,P2B,601,511,695,2194097.28,0.0,0.0
+586,202603,PJ,N/D,NA,Demais,N,"H - Transporte, armazenagem e correio",S,B2B,49,49,99,4042073.47,0.0,0.0
+587,202504,PJ,MANU,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,P2B,16883,5469,24206,81914372.88,0.0,0.0
+588,202604,PJ,DICT,Pix,Microempresa,N,F - Construcao,N,B2B,420580,182330,827376,5119228514.21,0.0,0.0
+589,202608,PJ,QRES,Pix,Demais,N,D - Eletricidade e gas,N,B2B,1769597,97,2954458,1369798131.83,0.0,0.0
+590,202605,PF,N/D,NA,NA,N,Pessoa fisica,N,G2P,250,3678,4130,1192519.69,0.0,0.0
+591,202603,PJ,DICT,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,G2B,93,96,163,1313488.48,0.0,0.0
+592,202606,PJ,QRDN,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,37675981,2832,76626219,27558900178.58,0.0,0.0
+593,202507,PJ,MANU,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,72120,72120,7062528,4080639723.75,0.0,0.0
+594,202605,PJ,MANU,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,97,97,5328,995382.27,0.0,0.0
+595,202505,PJ,QRES,Pix,Pequeno Porte,N,C - Industrias de transformacao,S,B2B,1098,1098,3104,24007521.23,0.0,0.0
+596,202601,PJ,MANU,Pix,Microempresa,N,T - Servicos domesticos,N,P2B,879,563,2388,752217.92,0.0,0.0
+597,202606,PJ,QRES,Pix,Demais,N,U - Organismos internacionais e outras instituicoes extraterritoriais,N,P2B,5214,59,5985,1685872.28,0.0,0.0
+598,202603,PJ,QRES,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,655,655,1837,8730634.19,0.0,0.0
+599,202605,PJ,QRES,Pix,Demais,N,I - Alojamento e alimentacao,N,B2B,20378,1136,31505,9435729.38,0.0,0.0
+600,202512,PJ,DICT,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,N,G2B,1602,2090,3258,9690934.71,0.0,0.0
+601,202505,PJ,MANU,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,3376,3029,9722,106164157.31,0.0,0.0
+602,202605,PJ,MANU,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,4290,4082,23664,3585575657.95,0.0,0.0
+603,202508,PJ,QRDN,Pix,Demais,N,L - Atividades imobiliarias,N,P2B,447695,2205,639812,152133360.99,0.0,0.0
+604,202603,PJ,DICT,Pix,Demais,N,"H - Transporte, armazenagem e correio",N,B2B,154430,14590,415378,6043597621.8,0.0,0.0
+605,202608,PJ,QRDN,Pix,Demais,N,S - Outras atividades de servicos,S,B2B,307,307,909,2279645.37,0.0,0.0
+606,202509,PJ,DICT,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,P2B,271839,23819,442073,694625206.26,0.0,0.0
+607,202507,PJ,N/D,NA,Demais,N,C - Industrias de transformacao,S,B2B,82,82,130,8936488.22,0.0,0.0
+608,202510,PJ,QRDN,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,B2B,77308,2806,117950,37760057.08,0.0,0.0
+609,202607,PJ,MANU,Pix,Microempresa,S,S - Outras atividades de servicos,N,P2B,661362,225250,1227052,195428783.2,0.0,0.0
+610,202503,PJ,QRDN,Pix,Microempresa,N,S - Outras atividades de servicos,S,B2B,551,551,1176,1446027.57,0.0,0.0
+611,202607,PJ,QRES,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,P2B,5753,49,8514,345076.42,0.0,0.0
+612,202507,PJ,N/D,NA,Pequeno Porte,N,S - Outras atividades de servicos,S,B2B,21,21,43,166312.06,0.0,0.0
+613,202608,PJ,MANU,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,1722,455,2636,3026573.26,0.0,0.0
+614,202501,PJ,QRDN,Pix Saque,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,577,202,852,282297.91,0.0,282297.91
+615,202603,PJ,DICT,Pix,Pequeno Porte,N,T - Servicos domesticos,N,P2B,102,12,207,151865.02,0.0,0.0
+616,202609,PJ,QRDN,Pix,Microempresa,N,S - Outras atividades de servicos,N,P2B,2702735,53388,4053415,312094292.76,0.0,0.0
+617,202601,PJ,QRDN,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,7814961,572,30112152,1172373704.73,0.0,0.0
+618,202503,PJ,DICT,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,564510,66998,686604,847840112.74,0.0,0.0
+619,202504,PJ,QRDN,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,S,B2B,177,177,325,93633.47,0.0,0.0
+620,202511,PJ,DICT,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,B2B,38177,32825,72545,96412811.76,0.0,0.0
+621,202512,PJ,QRES,Pix,Pequeno Porte,N,B - Industrias extrativas,S,B2B,18,18,37,269591.84,0.0,0.0
+622,202507,PF,QRDN,Pix,NA,N,Pessoa fisica,N,B2P,1361301,561778,3633428,317178105.94,0.0,0.0
+623,202604,PJ,QRDN,Pix Saque,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,920,206,1479,591116.9,0.0,591116.9
+624,202606,PJ,MANU,Pix,Demais,N,D - Eletricidade e gas,N,B2B,3172,1992,45468,3065932500.92,0.0,0.0
+625,202602,PJ,MANU,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",S,B2B,555,555,6505,8798209034.63,0.0,0.0
+626,202503,PJ,N/D,NA,Demais,N,P - Educacao,S,B2B,16,16,20,701279.71,0.0,0.0
+627,202506,PJ,QRDN,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,24,31,88,36346.56,0.0,0.0
+628,202606,PJ,MANU,Pix,Microempresa,N,J - Informação e comunicação,S,B2B,12444,12444,108167,402541182.45,0.0,0.0
+629,202506,PJ,MANU,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,23256,23256,182030,560770529.41,0.0,0.0
+630,202504,PJ,QRDN,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,P2B,71986,1514,95858,45609258.99,0.0,0.0
+631,202606,PJ,APES,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,1233,404,1491,98165.01,0.0,0.0
+632,202501,PJ,QRDN,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,G2B,1880,39,4430,198491202.46,0.0,0.0
+633,202507,PJ,DICT,Pix,Pequeno Porte,S,L - Atividades imobiliarias,N,P2B,140,24,215,188572.8,0.0,0.0
+634,202510,PF,INIC,Pix,NA,S,Pessoa fisica,N,P2P,124,12,170,69486.17,0.0,0.0
+635,202508,PJ,MANU,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,B2B,23188,22098,110759,1280951874.0,0.0,0.0
+636,202605,PJ,DICT,Pix,Pequeno Porte,S,Q - Saude humana e servicos sociais,N,P2B,132,15,169,87527.36,0.0,0.0
+637,202604,PJ,MANU,Pix,Pequeno Porte,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,3089,1202,7423,47494876.36,0.0,0.0
+638,202605,PJ,QRDN,Pix,Microempresa,S,P - Educacao,N,P2B,212961,11141,280908,25870172.47,0.0,0.0
+639,202501,PJ,INIC,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,21,21,35,105348.91,0.0,0.0
+640,202509,PJ,DICT,Pix,Demais,N,Q - Saude humana e servicos sociais,N,P2B,1039906,44732,1230049,1046033303.44,0.0,0.0
+641,202603,PJ,MANU,Pix,Pequeno Porte,N,S - Outras atividades de servicos,S,B2B,2049,2049,33580,50159176.14,0.0,0.0
+642,202606,PJ,DICT,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,P2B,1506306,154396,2372470,2288119329.26,0.0,0.0
+643,202602,PJ,INIC,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",S,B2B,24,24,53,96648.95,0.0,0.0
+644,202601,PJ,DICT,Pix,Demais,N,L - Atividades imobiliarias,N,B2B,65542,24808,105608,1532030975.19,0.0,0.0
+645,202602,PJ,AUTO,Pix,Demais,N,J - Informação e comunicação,N,P2B,330152,58,335820,20301398.01,0.0,0.0
+646,202504,PJ,QRES,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,G2B,196,44,609,332893.86,0.0,0.0
+647,202507,PJ,MANU,Pix,Microempresa,S,I - Alojamento e alimentacao,S,B2B,22635,22635,639637,65928399.05,0.0,0.0
+648,202506,PJ,QRES,Pix,Demais,N,B - Industrias extrativas,N,B2B,376,144,838,1128106.88,0.0,0.0
+649,202510,PJ,APDN,Pix,Demais,N,J - Informação e comunicação,N,P2B,391,59,436,18054.65,0.0,0.0
+650,202605,PJ,N/D,NA,Microempresa,N,N - Atividades administrativas e servicos complementares,S,B2B,557,557,910,6333954.36,0.0,0.0
+651,202609,PJ,QRES,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,G2B,14,16,21,566689.21,0.0,0.0
+652,202510,PF,MANU,Pix,NA,N,Pessoa fisica,N,G2P,2507,334437,371609,1042870258.98,0.0,0.0
+653,202506,PJ,N/D,NA,Pequeno Porte,N,Q - Saude humana e servicos sociais,N,P2B,1000,941,1114,2864240.03,0.0,0.0
+654,202609,PJ,DICT,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,P2B,1148,49,1601,306410.41,0.0,0.0
+655,202512,PJ,QRDN,Pix,Demais,N,B - Industrias extrativas,N,P2B,2083,229,3429,4008274.04,0.0,0.0
+656,202608,PJ,MANU,Pix,Pequeno Porte,N,B - Industrias extrativas,S,B2B,130,130,497,11438214.01,0.0,0.0
+657,202511,PJ,AUTO,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,3075,28,3204,149719.78,0.0,0.0
+658,202508,PJ,APDN,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,13,13,14,307.23,0.0,0.0
+659,202510,PJ,QRES,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,69,69,204,20352046.06,0.0,0.0
+660,202602,PJ,DICT,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,N,P2B,1472047,186821,2219653,804139466.47,0.0,0.0
+661,202602,PJ,AUTO,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,161,15,162,16846.07,0.0,0.0
+662,202503,PJ,N/D,NA,Microempresa,N,I - Alojamento e alimentacao,S,B2B,492,492,713,2706442.93,0.0,0.0
+663,202505,PJ,N/D,NA,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,64,62,72,797902.76,0.0,0.0
+664,202601,PJ,DICT,Pix,Pequeno Porte,S,J - Informação e comunicação,N,B2B,184,47,261,366324.05,0.0,0.0
+665,202607,PJ,DICT,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,566875,566875,4800489,16816354242.12,0.0,0.0
+666,202602,PJ,QRDN,Pix Saque,Microempresa,S,S - Outras atividades de servicos,N,P2B,238,12,333,48704.96,0.0,48704.96
+667,202605,PJ,APES,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,1159,647,1366,58830.78,0.0,0.0
+668,202512,PJ,DICT,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,N,P2B,658823,70358,786192,873963479.96,0.0,0.0
+669,202505,PJ,MANU,Pix,Pequeno Porte,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,1310,1520,6161,309788417.72,0.0,0.0
+670,202505,PJ,MANU,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,N,G2B,128,196,240,1015979.48,0.0,0.0
+671,202509,PJ,QRES,Pix,Microempresa,N,L - Atividades imobiliarias,N,P2B,42063,4503,53495,32258848.48,0.0,0.0
+672,202506,PF,APDN,Pix,NA,S,Pessoa fisica,N,P2P,83,82,83,1652.8,0.0,0.0
+673,202512,PJ,DICT,Pix,Demais,N,B - Industrias extrativas,N,B2B,15191,3472,34515,719103035.5,0.0,0.0
+674,202512,PJ,DICT,Pix,Microempresa,N,B - Industrias extrativas,N,G2B,62,58,110,1438328.25,0.0,0.0
+675,202506,PJ,QRDN,Pix,Demais,N,Q - Saude humana e servicos sociais,N,P2B,940419,9695,1271735,215498634.43,0.0,0.0
+676,202503,PJ,QRDN,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,1582375,6035,6142973,2926651734.45,0.0,0.0
+677,202502,PJ,QRES,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,S,B2B,423,423,887,7361948.19,0.0,0.0
+678,202504,PJ,QRES,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,13675,857,18635,1295635.0,0.0,0.0
+679,202508,PJ,N/D,NA,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,S,B2B,105,105,167,1966431.17,0.0,0.0
+680,202603,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,G2B,713,836,1283,12709361.9,0.0,0.0
+681,202504,PJ,MANU,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,189,279,696,16866609.94,0.0,0.0
+682,202605,PJ,DICT,Pix,Microempresa,S,I - Alojamento e alimentacao,N,B2B,413213,164984,844506,404178985.76,0.0,0.0
+683,202607,PJ,QRDN,Pix,Microempresa,N,T - Servicos domesticos,N,B2B,195,44,301,61152.59,0.0,0.0
+684,202609,PJ,MANU,Pix,Microempresa,S,C - Industrias de transformacao,N,B2B,19448,85928,419207,260046523.92,0.0,0.0
+685,202604,PJ,APDN,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,N,B2B,73,73,86,5971.44,0.0,0.0
+686,202603,PJ,QRDN,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,10038,849,18631,17308359.65,0.0,0.0
+687,202508,PJ,DICT,Pix,Microempresa,N,D - Eletricidade e gas,S,B2B,28,28,112,580605.87,0.0,0.0
+688,202512,PJ,MANU,Pix,Microempresa,N,F - Construcao,N,G2B,415,970,2228,64960656.73,0.0,0.0
+689,202504,PJ,N/D,NA,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,77,77,123,8184347.1,0.0,0.0
+690,202505,PJ,QRES,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,40,42,80,159831.41,0.0,0.0
+691,202511,PJ,N/D,NA,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,B2B,415,3176,6071,649452.44,0.0,0.0
+692,202504,PJ,N/D,NA,Demais,N,"H - Transporte, armazenagem e correio",N,B2B,844,1288,1897,12670106.76,0.0,0.0
+693,202507,PJ,QRES,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",N,P2B,133956,2165,194558,15724336.63,0.0,0.0
+694,202511,PJ,DICT,NA,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,13,13,15,29778.43,0.0,0.0
+695,202507,PJ,QRES,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,525,525,1708,6853661.67,0.0,0.0
+696,202607,PJ,QRDN,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,B2B,1056,81,1415,85161.29,0.0,0.0
+697,202503,PJ,MANU,Pix,Demais,N,L - Atividades imobiliarias,S,B2B,2617,2617,44618,973980662.1,0.0,0.0
+698,202606,PJ,QRES,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,2348,2348,9712,513670291.68,0.0,0.0
+699,202601,PJ,MANU,Pix,Demais,N,S - Outras atividades de servicos,N,P2B,1523119,138078,3037171,378418930.22,0.0,0.0
+700,202602,PJ,MANU,Pix,Demais,N,"H - Transporte, armazenagem e correio",N,G2B,127,332,1419,232385909.16,0.0,0.0
+701,202610,PJ,DICT,Pix,Microempresa,N,Q - Saude humana e servicos sociais,N,G2B,1847,6296,10150,69538389.71,0.0,0.0
+702,202602,PJ,N/D,NA,Microempresa,S,P - Educacao,N,P2B,2036,1962,2357,1587020.19,0.0,0.0
+703,202501,PJ,DICT,Pix,Demais,N,P - Educacao,N,P2B,320549,11712,368371,410324068.52,0.0,0.0
+704,202601,PJ,MANU,Pix,Demais,N,F - Construcao,S,B2B,6284,6284,37922,6999615483.48,0.0,0.0
+705,202502,PJ,DICT,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,111722,111722,863770,6587877886.07,0.0,0.0
+706,202606,PJ,QRDN,Pix,Microempresa,S,Q - Saude humana e servicos sociais,N,P2B,20494,530,28935,1274062.12,0.0,0.0
+707,202505,PJ,QRES,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,1790177,4058,4706668,85819064.71,0.0,0.0
+708,202503,PF,QRDN,Pix,NA,N,Pessoa fisica,N,P2P,35252213,1272478,109071209,3176680031.87,0.0,0.0
+709,202605,PJ,DICT,Pix,Pequeno Porte,S,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,510,104,2026,2341189.12,0.0,0.0
+710,202609,PJ,DICT,Pix,Demais,N,I - Alojamento e alimentacao,N,G2B,103,120,202,7677853.86,0.0,0.0
+711,202610,PJ,MANU,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",S,B2B,1873,1873,76300,50527218.56,0.0,0.0
+712,202608,PJ,QRES,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,2022,145,3131,1785602.73,0.0,0.0
+713,202510,PJ,DICT,Pix,Microempresa,S,C - Industrias de transformacao,N,P2B,2506635,266042,3637701,1119683259.89,0.0,0.0
+714,202505,PJ,DICT,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,S,B2B,12604,12604,71252,1175289784.14,0.0,0.0
+715,202604,PF,DICT,Pix,NA,N,Pessoa fisica,S,P2P,62791997,62791997,332930482,187028889967.27,0.0,0.0
+716,202512,PJ,QRES,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,N,P2B,663236,39009,856605,68285121.23,0.0,0.0
+717,202610,PJ,MANU,Pix,Demais,N,F - Construcao,N,P2B,13636,8015,21982,464485153.83,0.0,0.0
+718,202602,PJ,MANU,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,P2B,16702,5628,22887,103514539.07,0.0,0.0
+719,202505,PJ,DICT,Pix,Demais,N,C - Industrias de transformacao,N,G2B,422,545,1466,158636664.67,0.0,0.0
+720,202508,PJ,MANU,Pix,Microempresa,N,I - Alojamento e alimentacao,N,B2B,42368,148522,1434206,998707826.01,0.0,0.0
+721,202610,PJ,QRES,Pix,Demais,N,L - Atividades imobiliarias,N,B2B,2235,733,2790,10437712.15,0.0,0.0
+722,202504,PF,INIC,Pix,NA,N,Pessoa fisica,N,P2P,54,54,80,108424.51,0.0,0.0
+723,202607,PF,DICT,Pix,NA,S,Pessoa fisica,N,G2P,6205,368556,390531,204190909.98,0.0,0.0
+724,202510,PJ,N/D,NA,Demais,N,U - Organismos internacionais e outras instituicoes extraterritoriais,N,B2B,14,15,16,16577.6,0.0,0.0
+725,202603,PJ,DICT,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,G2G,582,523,2919,135414716.38,0.0,0.0
+726,202603,PJ,QRES,Pix,Microempresa,N,T - Servicos domesticos,N,P2B,2067,170,2990,259687.09,0.0,0.0
+727,202506,PJ,MANU,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,92485,112067,315214,2083615051.04,0.0,0.0
+728,202605,PJ,MANU,Pix,Pequeno Porte,S,"H - Transporte, armazenagem e correio",N,B2B,39,40,210,883507.24,0.0,0.0
+729,202605,PJ,INIC,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,1659,1659,8908,9928168.99,0.0,0.0
+730,202510,PJ,AUTO,Pix,Microempresa,N,S - Outras atividades de servicos,N,P2B,33,16,33,3674.59,0.0,0.0
+731,202508,PJ,N/D,NA,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,3001,2525,3524,28809880.66,0.0,0.0
+732,202506,PJ,MANU,Pix,Pequeno Porte,S,P - Educacao,N,B2B,33,39,126,168779.07,0.0,0.0
+733,202606,PJ,AUTO,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,475,22,523,102337.81,0.0,0.0
+734,202501,PJ,DICT,Pix,Demais,N,N - Atividades administrativas e servicos complementares,S,B2B,9930,9930,58112,5978189387.97,0.0,0.0
+735,202511,PJ,N/D,NA,Demais,N,D - Eletricidade e gas,N,P2B,22,20,24,160521.63,0.0,0.0
+736,202608,PF,APDN,Pix,NA,N,Pessoa fisica,N,P2P,180809,129276,262856,6089145.12,0.0,0.0
+737,202609,PJ,DICT,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,9209369,303649,14422632,9709553742.09,0.0,0.0
+738,202506,PJ,N/D,NA,Microempresa,N,P - Educacao,S,B2B,156,156,231,889829.65,0.0,0.0
+739,202503,PJ,QRDN,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,564,191,721,120389.02,0.0,0.0
+740,202601,PJ,QRDN,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,P2G,13106948,4739,23607499,8745448923.07,0.0,0.0
+741,202503,PJ,DICT,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,N,P2B,838093,34116,1187471,394171754.45,0.0,0.0
+742,202602,PJ,QRDN,Pix,Microempresa,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,3000,513,3545,1860386.51,0.0,0.0
+743,202511,PJ,QRDN,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,191,191,1270,20664370.02,0.0,0.0
+744,202510,PJ,DICT,Pix,Microempresa,S,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,46,46,280,416594.12,0.0,0.0
+745,202503,PJ,DICT,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,G2B,652,810,1557,35276587.21,0.0,0.0
+746,202504,PJ,DICT,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,8673,1576,15607,305374338.5,0.0,0.0
+747,202609,PJ,QRDN,Pix Saque,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,160,160,993,434916.64,0.0,434916.64
+748,202606,PJ,QRDN,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,G2B,11,12,19,21447.26,0.0,0.0
+749,202511,PJ,QRES,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,66,91,104,68736.85,0.0,0.0
+750,202504,PJ,QRES,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",S,B2B,1160,1160,2709,9439964.53,0.0,0.0
+751,202603,PJ,MANU,Pix,Microempresa,N,J - Informação e comunicação,S,B2B,12819,12819,107909,413939757.33,0.0,0.0
+752,202512,PJ,QRDN,Pix,Microempresa,S,N - Atividades administrativas e servicos complementares,S,B2B,211,211,424,167147.21,0.0,0.0
+753,202608,PJ,QRDN,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,1121444,693,3215393,142404772.19,0.0,0.0
+754,202507,PJ,N/D,NA,Microempresa,S,I - Alojamento e alimentacao,N,B2B,3218,25244,42681,3934541.75,0.0,0.0
+755,202509,PJ,MANU,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,10609,4624,24996,82661920.77,0.0,0.0
+756,202604,PJ,QRDN,Pix,Microempresa,S,J - Informação e comunicação,N,B2B,9181,2952,12209,4689448.98,0.0,0.0
+757,202604,PJ,QRES,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,B2B,53377,8254,75022,48291131.31,0.0,0.0
+758,202609,PJ,QRES,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,B2B,75511,19559,106404,15791930.46,0.0,0.0
+759,202606,PJ,QRES,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,P2B,3543,45,5017,200864.02,0.0,0.0
+760,202610,PJ,MANU,Pix,Microempresa,N,J - Informação e comunicação,S,B2B,12288,12288,113554,414995130.86,0.0,0.0
+761,202605,PJ,DICT,Pix,Pequeno Porte,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,1578,426,3474,7928919.16,0.0,0.0
+762,202512,PJ,QRES,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,N,G2B,12,12,12,120086.74,0.0,0.0
+763,202609,PJ,INIC,Pix,Microempresa,N,P - Educacao,S,B2B,48,48,187,359841.22,0.0,0.0
+764,202512,PJ,DICT,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,124675,124675,1098881,9573826204.73,0.0,0.0
+765,202609,PJ,DICT,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,427979,275822,1481781,1982279072.88,0.0,0.0
+766,202510,PJ,N/D,NA,Microempresa,N,F - Construcao,N,P2B,7122,6732,8114,16142378.41,0.0,0.0
+767,202602,PF,MANU,Pix,NA,N,Pessoa fisica,N,G2P,2446,292014,322939,783498877.45,0.0,0.0
+768,202510,PJ,MANU,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,113494,36405,192249,536293402.5,0.0,0.0
+769,202606,PJ,DICT,Pix,Demais,N,S - Outras atividades de servicos,N,B2B,502999,128300,814984,1494421873.54,0.0,0.0
+770,202609,PJ,DICT,Pix,Demais,N,D - Eletricidade e gas,S,B2B,244,244,1365,656017201.44,0.0,0.0
+771,202610,PJ,QRDN,Pix,Microempresa,N,Q - Saude humana e servicos sociais,S,B2B,704,704,1357,2841443.3,0.0,0.0
+772,202602,PJ,QRDN,Pix,Microempresa,N,J - Informação e comunicação,N,G2B,197,192,306,138415.25,0.0,0.0
+773,202607,PJ,N/D,NA,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,3070,1106,3563,7097673.74,0.0,0.0
+774,202610,PJ,QRES,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",S,G2G,14,14,50,15348558.56,0.0,0.0
+775,202503,PJ,MANU,Pix,Pequeno Porte,S,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,269,104,834,184664.13,0.0,0.0
+776,202604,PJ,DICT,Pix,Microempresa,S,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,817,817,2801,2516760.42,0.0,0.0
+777,202501,PJ,DICT,Pix,Microempresa,N,L - Atividades imobiliarias,N,G2B,83,143,259,2340891.95,0.0,0.0
+778,202502,PJ,MANU,Pix,Pequeno Porte,S,S - Outras atividades de servicos,N,B2B,30,40,112,55601.76,0.0,0.0
+779,202610,PJ,QRDN,Pix,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,G2B,42,26,90,58229.6,0.0,0.0
+780,202509,PJ,APDN,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,P2B,1175,902,1417,67147.44,0.0,0.0
+781,202512,PJ,N/D,NA,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,2319,331,2554,5623044.65,0.0,0.0
+782,202509,PJ,QRES,Pix,Demais,N,D - Eletricidade e gas,N,G2B,409,36,1495,2296275.36,0.0,0.0
+783,202608,PJ,MANU,Pix,Demais,N,P - Educacao,S,B2B,2955,2955,95784,2138213339.56,0.0,0.0
+784,202604,PJ,MANU,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,673,1492,5890,404590005.81,0.0,0.0
+785,202506,PJ,DICT,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,B2B,398239,127142,1087570,5142859906.84,0.0,0.0
+786,202505,PJ,MANU,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,B2B,37143,35495,224434,1804716368.43,0.0,0.0
+787,202604,PJ,MANU,Pix,Demais,N,P - Educacao,S,B2B,2836,2836,99331,1856247696.08,0.0,0.0
+788,202608,PF,APES,Pix,NA,N,Pessoa fisica,S,P2P,92,92,203,4562.02,0.0,0.0
+789,202605,PJ,DICT,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,B2B,483736,149966,1408361,6751121138.36,0.0,0.0
+790,202507,PJ,APDN,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",N,P2B,20,17,23,2461.4,0.0,0.0
+791,202607,PJ,APDN,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,34,13,36,1899.68,0.0,0.0
+792,202509,PJ,MANU,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,1681,1000,4775,66014960.08,0.0,0.0
+793,202601,PJ,DICT,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,308899,196221,922310,1183197305.78,0.0,0.0
+794,202512,PJ,QRDN,Pix,Demais,N,F - Construcao,S,B2B,59,59,675,15907433.2,0.0,0.0
+795,202502,PJ,DICT,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,P2G,73935,3243,84758,41343324.21,0.0,0.0
+796,202502,PJ,MANU,Pix,Demais,N,C - Industrias de transformacao,N,B2B,50147,26008,395387,32031540810.44,0.0,0.0
+797,202507,PJ,QRDN,Pix,Microempresa,S,I - Alojamento e alimentacao,N,B2B,297739,80827,487978,23078799.42,0.0,0.0
+798,202606,PJ,N/D,NA,Demais,N,P - Educacao,N,P2B,662,468,796,1015780.16,0.0,0.0
+799,202505,PJ,QRES,Pix,Demais,N,F - Construcao,N,B2B,1927,570,2848,16252243.96,0.0,0.0
+800,202601,PJ,QRDN,Pix Saque,Pequeno Porte,N,N - Atividades administrativas e servicos complementares,N,B2B,1998,381,3345,2378030.38,0.0,2378030.38
+801,202601,PJ,MANU,Pix,Microempresa,S,I - Alojamento e alimentacao,N,B2B,20829,108394,960611,358498513.78,0.0,0.0
+802,202510,PJ,QRDN,Pix Saque,Microempresa,N,C - Industrias de transformacao,N,P2B,2101,45,3648,510368.2,0.0,510368.2
+803,202602,PJ,QRES,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,515552,66984,852536,336841191.96,0.0,0.0
+804,202501,PJ,DICT,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,G2B,26,27,50,179005.4,0.0,0.0
+805,202602,PJ,QRES,Pix,Pequeno Porte,N,B - Industrias extrativas,N,P2B,2168,218,3655,1865073.46,0.0,0.0
+806,202507,PJ,DICT,Pix,Demais,N,S - Outras atividades de servicos,N,P2B,6048533,205073,9323419,1809729104.22,0.0,0.0
+807,202502,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,G2B,395,454,685,9567466.79,0.0,0.0
+808,202506,PJ,QRES,Pix,Demais,N,U - Organismos internacionais e outras instituicoes extraterritoriais,N,B2B,220,29,269,133847.77,0.0,0.0
+809,202506,PJ,QRDN,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,4963,213,7086,297423.93,0.0,0.0
+810,202511,PJ,QRDN,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,44130679,36709,120477295,12348415244.57,0.0,0.0
+811,202512,PJ,QRDN,Pix,Microempresa,N,L - Atividades imobiliarias,S,B2B,190,190,527,1897859.23,0.0,0.0
+812,202607,PJ,MANU,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,G2B,88,131,148,1615819.57,0.0,0.0
+813,202609,PJ,APES,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,640,323,814,34154.61,0.0,0.0
+814,202606,PF,DICT,Pix,NA,N,Pessoa fisica,S,P2P,63803668,63803668,350544655,193552484490.51,0.0,0.0
+815,202511,PJ,MANU,Pix,Microempresa,N,F - Construcao,N,B2B,29149,55686,159367,1293712892.4,0.0,0.0
+816,202502,PJ,DICT,Pix,Microempresa,N,P - Educacao,N,B2B,217555,88503,344629,890432835.8,0.0,0.0
+817,202503,PJ,QRDN,Pix Saque,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,128628,171,321357,92783911.18,0.0,92783911.18
+818,202610,PJ,QRES,Pix,Demais,N,L - Atividades imobiliarias,S,B2B,187,187,456,8279646.86,0.0,0.0
+819,202604,PJ,QRDN,Pix,Demais,N,N - Atividades administrativas e servicos complementares,S,B2B,147,147,17905,48632436.22,0.0,0.0
+820,202505,PJ,N/D,NA,Demais,N,I - Alojamento e alimentacao,S,B2B,29,29,35,1121704.56,0.0,0.0
+821,202605,PJ,MANU,Pix,Microempresa,N,S - Outras atividades de servicos,N,G2B,138,158,282,1354693.61,0.0,0.0
+822,202503,PJ,QRES,Pix,Microempresa,N,Q - Saude humana e servicos sociais,N,P2B,1222007,71208,1371193,378607203.28,0.0,0.0
+823,202510,PJ,QRDN,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,29529464,159185,76749787,4528859599.91,0.0,0.0
+824,202609,PJ,MANU,Pix,Demais,N,B - Industrias extrativas,S,B2B,443,443,3736,39674671527.55,0.0,0.0
+825,202606,PJ,DICT,Pix,Microempresa,S,"K - Atividades financeiras, de seguros e servicos relacionados",S,B2B,31,31,149,250030.77,0.0,0.0
+826,202508,PJ,DICT,Pix,Pequeno Porte,N,L - Atividades imobiliarias,N,P2B,104541,13391,130739,448197778.55,0.0,0.0
+827,202502,PJ,DICT,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",N,B2B,16264,5292,29532,358680424.93,0.0,0.0
+828,202605,PJ,QRDN,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,P2B,79907,1216,125883,22815000.13,0.0,0.0
+829,202509,PJ,N/D,NA,Pequeno Porte,S,F - Construcao,N,B2B,15,23,29,3264.14,0.0,0.0
+830,202505,PJ,MANU,Pix,Demais,N,S - Outras atividades de servicos,N,B2B,72273,49650,256916,1377418801.19,0.0,0.0
+831,202504,PJ,DICT,Pix,Demais,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,992573,85295,1276772,2187291112.42,0.0,0.0
+832,202507,PJ,QRES,Pix,Pequeno Porte,S,S - Outras atividades de servicos,N,B2B,206,60,248,31387.7,0.0,0.0
+833,202607,PJ,QRDN,Pix,Microempresa,N,F - Construcao,S,B2B,603,603,1327,4830276.9,0.0,0.0
+834,202502,PJ,QRES,Pix,Pequeno Porte,N,S - Outras atividades de servicos,S,B2B,216,216,485,1838956.9,0.0,0.0
+835,202605,PJ,MANU,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",N,B2B,15576,17186,149304,1880440563.03,0.0,0.0
+836,202507,PJ,QRDN,Pix,Demais,N,P - Educacao,N,B2B,144518,3253,205807,109075546.76,0.0,0.0
+837,202511,PJ,N/D,NA,Pequeno Porte,N,I - Alojamento e alimentacao,S,B2B,94,94,136,969999.98,0.0,0.0
+838,202508,PJ,MANU,Pix,Microempresa,S,J - Informação e comunicação,N,B2B,8116,17571,36133,58926336.29,0.0,0.0
+839,202610,PJ,APDN,Pix,Microempresa,S,T - Servicos domesticos,N,P2B,105,75,127,3319.72,0.0,0.0
+840,202604,PJ,DICT,Pix,Demais,N,I - Alojamento e alimentacao,N,B2B,43035,7989,90856,756021136.78,0.0,0.0
+841,202509,PJ,QRDN,Pix,Demais,N,L - Atividades imobiliarias,N,P2B,422256,2273,593077,157997022.39,0.0,0.0
+842,202603,PJ,QRDN,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,G2B,3067,71,6002,530130466.1,0.0,0.0
+843,202602,PJ,MANU,Pix,Demais,N,D - Eletricidade e gas,N,G2B,17,144,416,94865800.13,0.0,0.0
+844,202512,PJ,MANU,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,42799,42799,8383092,103653597508.82,0.0,0.0
+845,202503,PJ,N/D,NA,Pequeno Porte,N,B - Industrias extrativas,N,B2B,48,66,89,189695.04,0.0,0.0
+846,202607,PJ,QRES,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,B2B,73452,11272,113634,79142143.0,0.0,0.0
+847,202512,PJ,DICT,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,B2B,45656,37365,87270,129090502.98,0.0,0.0
+848,202605,PJ,QRDN,Pix,Microempresa,N,L - Atividades imobiliarias,S,B2B,250,250,641,2232360.37,0.0,0.0
+849,202512,PF,MANU,Pix,NA,N,Pessoa fisica,N,P2P,52632768,63723962,307605339,67179815382.39,0.0,0.0
+850,202601,PJ,QRES,Pix,Pequeno Porte,N,J - Informação e comunicação,S,B2B,404,404,1088,8835197.62,0.0,0.0
+851,202610,PJ,INIC,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,15,15,56,204806.53,0.0,0.0
+852,202610,PJ,N/D,NA,Microempresa,S,T - Servicos domesticos,N,B2B,318,2540,4937,303193.38,0.0,0.0
+853,202606,PJ,DICT,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,P2B,182575,30028,262525,110881522.41,0.0,0.0
+854,202605,PJ,QRES,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,8056,8056,25404,150420051.89,0.0,0.0
+855,202506,PJ,QRDN,Pix,Demais,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,G2B,2791,50,5914,250279260.95,0.0,0.0
+856,202505,PJ,MANU,Pix,Microempresa,N,J - Informação e comunicação,N,G2B,340,517,1084,6375423.6,0.0,0.0
+857,202605,PJ,AUTO,Pix,Microempresa,N,J - Informação e comunicação,N,B2B,488,118,543,69376.75,0.0,0.0
+858,202610,PJ,QRDN,Pix,Demais,N,I - Alojamento e alimentacao,N,P2B,8209521,11268,14006348,796040904.98,0.0,0.0
+859,202610,PJ,N/D,NA,Demais,N,F - Construcao,N,P2B,1228,1085,1448,11868637.02,0.0,0.0
+860,202605,PJ,MANU,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,2259,583,3406,4229498.29,0.0,0.0
+861,202511,PJ,N/D,NA,Microempresa,N,L - Atividades imobiliarias,N,B2B,1240,5662,9100,3967943.93,0.0,0.0
+862,202607,PJ,QRES,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",S,B2B,199,199,426,1869392.61,0.0,0.0
+863,202608,PJ,MANU,Pix,Microempresa,S,C - Industrias de transformacao,N,B2B,20281,81817,376457,241226824.45,0.0,0.0
+864,202602,PJ,QRES,Pix,Microempresa,N,I - Alojamento e alimentacao,S,B2B,7344,7344,22212,43730159.47,0.0,0.0
+865,202610,PJ,MANU,Pix,Demais,N,"H - Transporte, armazenagem e correio",N,G2B,174,282,1323,205841228.93,0.0,0.0
+866,202609,PJ,MANU,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,849551,369708,2504405,480318474.2,0.0,0.0
+867,202603,PJ,QRDN,Pix Saque,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,15,15,62,56260.26,0.0,56260.26
+868,202501,PJ,QRES,Pix,Microempresa,N,Q - Saude humana e servicos sociais,S,B2B,2441,2441,4837,10880928.23,0.0,0.0
+869,202507,PJ,DICT,Pix,Pequeno Porte,S,Q - Saude humana e servicos sociais,N,P2B,350,40,445,136370.87,0.0,0.0
+870,202503,PJ,QRDN,Pix,NA,N,Pessoa fisica,N,P2B,811,636,1214,118147.62,0.0,0.0
+871,202603,PJ,N/D,NA,Microempresa,S,S - Outras atividades de servicos,S,B2B,413,413,640,1038922.1,0.0,0.0
+872,202504,PJ,QRES,Pix Saque,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,2052,116,2870,540238.86,0.0,540238.86
+873,202605,PJ,N/D,NA,Microempresa,S,N - Atividades administrativas e servicos complementares,N,B2B,3012,31113,58428,6410441.2,0.0,0.0
+874,202508,PJ,N/D,NA,Demais,N,S - Outras atividades de servicos,N,B2B,2667,8635,12323,12811686.35,0.0,0.0
+875,202508,PJ,DICT,Pix,Pequeno Porte,N,P - Educacao,S,B2B,4822,4822,25316,208961943.41,0.0,0.0
+876,202507,PJ,QRDN,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,6644,123,8724,936392.28,0.0,0.0
+877,202602,PJ,AUTO,Pix,Demais,N,Q - Saude humana e servicos sociais,N,P2B,631,27,660,38148.63,0.0,0.0
+878,202604,PJ,QRES,Pix,Microempresa,N,J - Informação e comunicação,N,B2B,53137,6990,76190,32687477.38,0.0,0.0
+879,202502,PJ,QRES,Pix,Pequeno Porte,N,P - Educacao,S,B2B,239,239,497,4307652.68,0.0,0.0
+880,202506,PJ,QRDN,Pix,Demais,N,"R - Artes, cultura, esporte e recreacao",N,P2B,18072317,4687,301363571,22067076479.88,0.0,0.0
+881,202601,PJ,N/D,NA,Microempresa,S,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,18,21,43,7148.37,0.0,0.0
+882,202601,PJ,DICT,Pix,Microempresa,S,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,11832,4454,21511,44697045.81,0.0,0.0
+883,202604,PJ,N/D,NA,Microempresa,S,P - Educacao,S,B2B,56,56,77,156702.11,0.0,0.0
+884,202607,PJ,QRDN,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,N,B2B,39178,7456,45983,18775022.4,0.0,0.0
+885,202506,PJ,QRES,Pix,Microempresa,S,Q - Saude humana e servicos sociais,N,B2B,735,448,1024,279685.21,0.0,0.0
+886,202604,PJ,MANU,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,G2B,229,540,1071,13039724.16,0.0,0.0
+887,202507,PJ,QRDN,Pix,Microempresa,S,C - Industrias de transformacao,S,B2B,384,384,672,189025.07,0.0,0.0
+888,202605,PJ,MANU,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",S,B2B,26852,26852,216753,689322274.96,0.0,0.0
+889,202508,PJ,DICT,Pix,Microempresa,S,F - Construcao,N,P2B,1064885,193837,1608572,986542810.14,0.0,0.0
+890,202605,PJ,QRDN,Pix,Demais,N,"H - Transporte, armazenagem e correio",S,B2B,44,44,254,9835121.09,0.0,0.0
+891,202610,PJ,DICT,Pix,Demais,N,L - Atividades imobiliarias,N,P2B,129973,24896,159729,1002682821.26,0.0,0.0
+892,202609,PJ,N/D,NA,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,992,992,1464,2074474.88,0.0,0.0
+893,202607,PJ,QRDN,Pix,Demais,N,"H - Transporte, armazenagem e correio",S,B2B,44,44,352,19880983.89,0.0,0.0
+894,202512,PJ,N/D,NA,Demais,N,J - Informação e comunicação,N,B2B,1256,1139,6634,12813393.88,0.0,0.0
+895,202503,PJ,MANU,Pix,Microempresa,N,P - Educacao,N,P2B,261401,53893,382401,152815339.43,0.0,0.0
+896,202503,PJ,MANU,Pix,Pequeno Porte,N,B - Industrias extrativas,S,B2B,116,116,634,8524891.56,0.0,0.0
+897,202603,PJ,DICT,Pix,Pequeno Porte,N,"M - Atividades profissionais, cientificas e tecnicas",N,P2B,542182,41611,991932,1084841614.16,0.0,0.0
+898,202610,PJ,QRDN,Pix,Microempresa,N,P - Educacao,N,P2B,1377433,32005,1932478,376931139.66,0.0,0.0
+899,202512,PJ,QRDN,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,P2B,4739446,22189,9916519,456608743.15,0.0,0.0
+900,202504,PJ,QRES,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,1529,291,2223,4932239.67,0.0,0.0
+901,202509,PJ,INIC,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,145,145,498,201262.71,0.0,0.0
+902,202608,PJ,MANU,NA,Microempresa,N,I - Alojamento e alimentacao,N,B2B,13,27,29,10296.27,0.0,0.0
+903,202605,PJ,QRDN,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,156,358,495,183981.13,0.0,0.0
+904,202605,PJ,QRES,Pix,Microempresa,S,Q - Saude humana e servicos sociais,N,B2B,1059,564,1431,409305.05,0.0,0.0
+905,202609,PJ,DICT,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,S,B2B,14529,14529,68935,680036851.31,0.0,0.0
+906,202608,PJ,MANU,Pix,Pequeno Porte,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,1337,470,2876,3695967.27,0.0,0.0
+907,202507,PJ,QRES,Pix,Pequeno Porte,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,B2B,3449,219,7406,73080797.28,0.0,0.0
+908,202606,PJ,MANU,Pix,Demais,N,S - Outras atividades de servicos,N,G2B,759,1094,2356,133670761.89,0.0,0.0
+909,202505,PJ,MANU,Pix,Pequeno Porte,N,P - Educacao,N,G2B,66,133,269,1389308.61,0.0,0.0
+910,202605,PJ,DICT,Pix,Pequeno Porte,N,"R - Artes, cultura, esporte e recreacao",S,B2B,2856,2856,15986,120920892.22,0.0,0.0
+911,202508,PJ,QRES,Pix,Pequeno Porte,S,"M - Atividades profissionais, cientificas e tecnicas",N,B2B,83,22,95,31350.83,0.0,0.0
+912,202508,PJ,APDN,Pix,Microempresa,N,F - Construcao,N,P2B,195,154,247,8758.0,0.0,0.0
+913,202607,PF,APDN,Pix,NA,N,Pessoa fisica,N,P2P,164039,117172,232096,5476645.07,0.0,0.0
+914,202603,PJ,QRDN,Pix,Demais,N,N - Atividades administrativas e servicos complementares,N,P2B,42944556,31789,125497497,12687977433.5,0.0,0.0
+915,202511,PJ,QRES,Pix,Demais,N,P - Educacao,S,B2B,140,140,388,12424560.77,0.0,0.0
+916,202607,PJ,N/D,NA,Microempresa,S,J - Informação e comunicação,N,P2B,1455,1407,1752,903320.34,0.0,0.0
+917,202608,PJ,QRDN,Pix,Microempresa,S,P - Educacao,S,B2B,287,287,644,169409.29,0.0,0.0
+918,202505,PJ,QRES,Pix,Demais,N,D - Eletricidade e gas,S,B2B,19,19,76,639261.38,0.0,0.0
+919,202607,PJ,MANU,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",S,B2B,894,894,7792,2426469.05,0.0,0.0
+920,202506,PJ,QRES,Pix,Microempresa,S,S - Outras atividades de servicos,S,B2B,6461,6461,13344,5777708.65,0.0,0.0
+921,202512,PJ,DICT,Pix,Pequeno Porte,N,"H - Transporte, armazenagem e correio",S,B2B,10789,10789,66194,1407648293.22,0.0,0.0
+922,202501,PJ,DICT,Pix,Demais,N,Q - Saude humana e servicos sociais,N,G2B,293,497,962,22986228.62,0.0,0.0
+923,202606,PJ,INIC,Pix,Pequeno Porte,N,I - Alojamento e alimentacao,S,B2B,33,33,153,79456.08,0.0,0.0
+924,202512,PJ,MANU,Pix,Microempresa,N,F - Construcao,S,B2B,13845,13845,89846,334761162.22,0.0,0.0
+925,202511,PJ,QRDN,Pix Saque,Microempresa,N,C - Industrias de transformacao,N,P2B,2280,67,3581,528025.98,0.0,528025.98
+926,202605,PJ,DICT,Pix,Pequeno Porte,N,J - Informação e comunicação,N,P2B,324264,12472,389963,181399760.99,0.0,0.0
+927,202502,PJ,MANU,Pix,Microempresa,S,F - Construcao,N,P2B,82914,54339,195305,69832268.82,0.0,0.0
+928,202506,PJ,DICT,Pix,Microempresa,N,P - Educacao,S,B2B,28639,28639,138225,517583190.59,0.0,0.0
+929,202610,PJ,MANU,Pix,Demais,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,4340,4388,26001,4167636245.52,0.0,0.0
+930,202509,PF,MANU,Pix,NA,S,Pessoa fisica,N,B2P,1308658,3459619,16076056,8341455536.12,0.0,0.0
+931,202604,PJ,APDN,Pix,Demais,N,C - Industrias de transformacao,N,P2B,3335,350,3884,209302.42,0.0,0.0
+932,202506,PJ,DICT,Pix,Microempresa,S,P - Educacao,N,P2B,856547,104235,1118766,321787198.95,0.0,0.0
+933,202502,PJ,DICT,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,N,P2B,11969,347,17092,1982933.01,0.0,0.0
+934,202504,PJ,N/D,NA,Demais,N,P - Educacao,S,B2B,14,14,18,105451.29,0.0,0.0
+935,202507,PJ,MANU,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",N,P2B,205034,39140,302636,81519143.08,0.0,0.0
+936,202506,PJ,QRDN,Pix,Demais,N,L - Atividades imobiliarias,N,P2B,437487,2052,621240,138427998.51,0.0,0.0
+937,202511,PF,QRES,Pix,NA,S,Pessoa fisica,N,G2P,21,22,26,16603.88,0.0,0.0
+938,202603,PJ,MANU,Pix,Microempresa,N,"K - Atividades financeiras, de seguros e servicos relacionados",N,P2B,24746,8044,107747,93361462.6,0.0,0.0
+939,202501,PJ,QRES,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,32,30,52,139335.87,0.0,0.0
+940,202606,PJ,N/D,NA,Microempresa,N,T - Servicos domesticos,N,P2B,31,31,32,29468.53,0.0,0.0
+941,202505,PJ,QRES,Pix,Demais,N,"O - Administracao publica, defesa e seguridade social",N,P2G,341127,901,451843,71751368.27,0.0,0.0
+942,202511,PJ,QRES,Pix,Pequeno Porte,N,C - Industrias de transformacao,N,B2B,49458,13951,68090,46384003.01,0.0,0.0
+943,202604,PJ,DICT,Pix,Pequeno Porte,N,S - Outras atividades de servicos,S,B2B,4736,4736,31596,147801845.94,0.0,0.0
+944,202604,PJ,N/D,NA,Microempresa,N,L - Atividades imobiliarias,S,B2B,100,100,152,921676.62,0.0,0.0
+945,202509,PJ,DICT,Pix,Demais,N,L - Atividades imobiliarias,S,B2B,3252,3252,14201,614687834.66,0.0,0.0
+946,202607,PJ,N/D,NA,Pequeno Porte,S,F - Construcao,N,B2B,17,24,40,4134.3,0.0,0.0
+947,202604,PJ,QRDN,Pix,Microempresa,N,S - Outras atividades de servicos,N,G2B,12,14,18,6464.28,0.0,0.0
+948,202608,PJ,AUTO,Pix,Demais,N,J - Informação e comunicação,N,P2B,1614789,140,1746816,108954408.9,0.0,0.0
+949,202511,PJ,N/D,NA,Microempresa,S,T - Servicos domesticos,N,P2B,217,215,246,140532.31,0.0,0.0
+950,202508,PJ,N/D,NA,Microempresa,S,I - Alojamento e alimentacao,N,G2B,11,12,14,3245.0,0.0,0.0
+951,202610,PJ,APES,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,P2B,17,14,20,687.58,0.0,0.0
+952,202605,PJ,QRES,Pix,Microempresa,S,F - Construcao,N,B2B,13351,6847,18913,6974964.55,0.0,0.0
+953,202602,PJ,DICT,Pix,Pequeno Porte,N,Q - Saude humana e servicos sociais,S,B2B,12515,12515,55189,512689570.58,0.0,0.0
+954,202509,PJ,DICT,Pix,Demais,N,I - Alojamento e alimentacao,N,G2B,150,162,282,2226294.52,0.0,0.0
+955,202512,PJ,DICT,Pix,Microempresa,N,"R - Artes, cultura, esporte e recreacao",S,B2B,19644,19644,103553,325399970.71,0.0,0.0
+956,202512,PJ,QRES,Pix,Pequeno Porte,N,P - Educacao,S,B2B,305,305,732,8027955.52,0.0,0.0
+957,202501,PJ,N/D,NA,Microempresa,S,L - Atividades imobiliarias,N,B2B,28,57,78,15818.36,0.0,0.0
+958,202602,PJ,MANU,Pix,Pequeno Porte,S,C - Industrias de transformacao,N,P2B,69,38,146,44737.86,0.0,0.0
+959,202508,PJ,QRDN,Pix,Microempresa,S,S - Outras atividades de servicos,N,B2B,50049,17851,66623,6827806.72,0.0,0.0
+960,202604,PJ,N/D,NA,Microempresa,N,P - Educacao,S,B2B,163,163,230,774879.13,0.0,0.0
+961,202503,PJ,MANU,Pix,Microempresa,S,I - Alojamento e alimentacao,N,B2B,19014,71507,427924,119569882.08,0.0,0.0
+962,202607,PJ,DICT,Pix,Microempresa,S,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,2872,4122,7469,14234452.13,0.0,0.0
+963,202509,PJ,MANU,Pix,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,P2B,2419,604,3540,4822902.94,0.0,0.0
+964,202501,PJ,N/D,NA,Microempresa,S,J - Informação e comunicação,S,B2B,33,33,40,34124.43,0.0,0.0
+965,202508,PJ,DICT,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",N,P2B,1386721,139589,2142741,2178388176.35,0.0,0.0
+966,202604,PJ,DICT,Pix,Demais,N,F - Construcao,N,G2B,238,287,564,79277458.46,0.0,0.0
+967,202503,PJ,DICT,Pix,Microempresa,N,P - Educacao,N,B2B,224017,90032,357169,905194545.99,0.0,0.0
+968,202601,PJ,MANU,Pix,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,B2B,2227,5521,15907,16936893.27,0.0,0.0
+969,202607,PJ,MANU,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",N,B2B,3349,4404,16778,366346844.51,0.0,0.0
+970,202505,PJ,DICT,Pix,Demais,N,B - Industrias extrativas,N,B2B,15315,1410,36381,500518346.54,0.0,0.0
+971,202503,PJ,QRDN,Pix Saque,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,395183,8089,627008,167794205.94,0.0,167794205.94
+972,202508,PJ,QRES,Pix,Demais,N,P - Educacao,S,B2B,143,143,312,5954507.16,0.0,0.0
+973,202605,PJ,QRES,Pix,Demais,N,L - Atividades imobiliarias,N,P2B,13882,931,17776,13821226.26,0.0,0.0
+974,202601,PJ,MANU,Pix,Microempresa,N,"M - Atividades profissionais, cientificas e tecnicas",N,G2B,381,1129,1973,15968492.61,0.0,0.0
+975,202504,PJ,QRES,Pix,Demais,N,U - Organismos internacionais e outras instituicoes extraterritoriais,N,P2B,5318,44,5827,1678049.21,0.0,0.0
+976,202609,PJ,QRDN,Pix,Microempresa,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,172,367,511,216291.83,0.0,0.0
+977,202503,PJ,N/D,NA,Microempresa,S,"R - Artes, cultura, esporte e recreacao",N,B2B,381,2300,3700,517628.25,0.0,0.0
+978,202510,PJ,MANU,Pix,Microempresa,S,"H - Transporte, armazenagem e correio",N,B2B,20595,82632,409244,389841406.21,0.0,0.0
+979,202508,PJ,N/D,NA,Microempresa,S,Q - Saude humana e servicos sociais,N,P2B,298,288,336,152746.94,0.0,0.0
+980,202509,PJ,DICT,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",S,B2B,46541,46541,558195,56753673900.84,0.0,0.0
+981,202501,PJ,DICT,Pix,Microempresa,N,"A - Agricultura, pecuaria, producao florestal, pesca e aquicultura",S,B2B,2575,2575,9795,94657302.14,0.0,0.0
+982,202608,PJ,QRDN,Pix,Demais,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,P2B,64342928,83837,290550197,27557484437.03,0.0,0.0
+983,202603,PJ,INIC,Pix,Microempresa,N,N - Atividades administrativas e servicos complementares,S,B2B,137,137,526,1178957.6,0.0,0.0
+984,202605,PJ,MANU,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,958,1854,5818,65172470.89,0.0,0.0
+985,202610,PJ,N/D,NA,Microempresa,N,Q - Saude humana e servicos sociais,S,B2B,224,224,310,1212770.87,0.0,0.0
+986,202503,PJ,MANU,Pix,Microempresa,N,B - Industrias extrativas,N,B2B,741,663,2035,24459438.67,0.0,0.0
+987,202605,PJ,DICT,Pix,Microempresa,N,D - Eletricidade e gas,S,B2B,32,32,94,687001.77,0.0,0.0
+988,202602,PJ,INIC,Pix,Microempresa,S,C - Industrias de transformacao,N,P2B,25,25,92,11495.18,0.0,0.0
+989,202503,PJ,DICT,Pix,Pequeno Porte,S,I - Alojamento e alimentacao,S,B2B,166,166,1682,1566265.92,0.0,0.0
+990,202506,PJ,N/D,NA,Demais,N,"E - Agua, esgoto, atividades de gestao de residuos e descontaminacao",N,B2B,94,146,204,374411.3,0.0,0.0
+991,202609,PJ,MANU,Pix,Demais,N,Q - Saude humana e servicos sociais,N,G2B,442,1108,3044,548975471.02,0.0,0.0
+992,202502,PJ,DICT,Pix,Pequeno Porte,S,L - Atividades imobiliarias,N,B2B,33,21,56,175989.09,0.0,0.0
+993,202506,PJ,MANU,Pix,Pequeno Porte,N,P - Educacao,N,G2B,68,157,372,1541713.29,0.0,0.0
+994,202507,PJ,APDN,Pix,Microempresa,S,S - Outras atividades de servicos,N,P2B,55,54,55,2539.46,0.0,0.0
+995,202608,PJ,QRES,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,G2B,30,46,52,26561.29,0.0,0.0
+996,202512,PJ,MANU,Pix,Microempresa,N,"H - Transporte, armazenagem e correio",S,B2B,13027,13027,278236,574290082.18,0.0,0.0
+997,202508,PJ,MANU,Pix,Demais,N,B - Industrias extrativas,N,G2B,15,32,113,31444168.9,0.0,0.0
+998,202507,PJ,QRDN,Pix Saque,Microempresa,N,N - Atividades administrativas e servicos complementares,N,P2B,421663,8580,688859,185349681.95,0.0,185349681.95
+999,202609,PJ,APDN,Pix,Pequeno Porte,N,"G - Comercio, reparacao de veiculos automotores e motocicletas",N,B2B,1460,1458,1966,131449.34,0.0,0.0
